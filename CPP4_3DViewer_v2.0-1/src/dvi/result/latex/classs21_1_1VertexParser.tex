@@ -1,0 +1,100 @@
+\hypertarget{classs21_1_1VertexParser}{}\doxysection{Класс s21\+::Vertex\+Parser}
+\label{classs21_1_1VertexParser}\index{s21::VertexParser@{s21::VertexParser}}
+
+
+{\ttfamily \#include $<$s21\+\_\+parser.\+h$>$}
+
+
+
+Граф наследования\+:s21\+::Vertex\+Parser\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=181pt]{classs21_1_1VertexParser__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса s21\+::Vertex\+Parser\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=282pt]{classs21_1_1VertexParser__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1VertexParser_adc41e22d63d51ca9df65782ee28b0880}{Vertex\+Parser}} (\mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}} \&manager)
+\begin{DoxyCompactList}\small\item\em Конструктор класса \mbox{\hyperlink{classs21_1_1VertexParser}{Vertex\+Parser}}, связывающий парсер с менеджером вершин. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1VertexParser_a6b5db41ec763777f65db7e57d989fea2}{parse\+Line}} (const std\+::string \&line) override
+\begin{DoxyCompactList}\small\item\em Обрабатывает строку, содержащую данные о вершине, и добавляет её в менеджер вершин. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}} \& \mbox{\hyperlink{classs21_1_1VertexParser_a6022077e4399276c409fc6ad35a3c006}{manager\+\_\+}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1VertexParser_adc41e22d63d51ca9df65782ee28b0880}\label{classs21_1_1VertexParser_adc41e22d63d51ca9df65782ee28b0880}} 
+\index{s21::VertexParser@{s21::VertexParser}!VertexParser@{VertexParser}}
+\index{VertexParser@{VertexParser}!s21::VertexParser@{s21::VertexParser}}
+\doxysubsubsection{\texorpdfstring{VertexParser()}{VertexParser()}}
+{\footnotesize\ttfamily s21\+::\+Vertex\+Parser\+::\+Vertex\+Parser (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}} \&}]{manager }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса \mbox{\hyperlink{classs21_1_1VertexParser}{Vertex\+Parser}}, связывающий парсер с менеджером вершин. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em manager} & Ссылка на объект \mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}}, который управляет вершинами. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1VertexParser_a6b5db41ec763777f65db7e57d989fea2}\label{classs21_1_1VertexParser_a6b5db41ec763777f65db7e57d989fea2}} 
+\index{s21::VertexParser@{s21::VertexParser}!parseLine@{parseLine}}
+\index{parseLine@{parseLine}!s21::VertexParser@{s21::VertexParser}}
+\doxysubsubsection{\texorpdfstring{parseLine()}{parseLine()}}
+{\footnotesize\ttfamily void s21\+::\+Vertex\+Parser\+::parse\+Line (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{line }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Обрабатывает строку, содержащую данные о вершине, и добавляет её в менеджер вершин. 
+
+Функция считывает координаты вершины из строки формата \char`\"{}v x y z\char`\"{} и передаёт их в объект \mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}} для добавления. Если строка имеет некорректный формат, выбрасывается исключение.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em line} & Строка, содержащая данные о вершине (должна начинаться с \char`\"{}v\char`\"{} и содержать три координаты).\\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::runtime\+\_\+error} & Если строка имеет неверный формат вершины. \\
+\hline
+\end{DoxyExceptions}
+
+
+Замещает \mbox{\hyperlink{classs21_1_1Parser_abca8e9aa0b5a113aa5aa75867b912098}{s21\+::\+Parser}}.
+
+
+
+\doxysubsection{Данные класса}
+\mbox{\Hypertarget{classs21_1_1VertexParser_a6022077e4399276c409fc6ad35a3c006}\label{classs21_1_1VertexParser_a6022077e4399276c409fc6ad35a3c006}} 
+\index{s21::VertexParser@{s21::VertexParser}!manager\_@{manager\_}}
+\index{manager\_@{manager\_}!s21::VertexParser@{s21::VertexParser}}
+\doxysubsubsection{\texorpdfstring{manager\_}{manager\_}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}}\& s21\+::\+Vertex\+Parser\+::manager\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/parser/\mbox{\hyperlink{s21__parser_8h}{s21\+\_\+parser.\+h}}\item 
+model/parser/\mbox{\hyperlink{s21__vertex__parser_8cpp}{s21\+\_\+vertex\+\_\+parser.\+cpp}}\end{DoxyCompactItemize}

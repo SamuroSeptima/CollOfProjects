@@ -1,0 +1,75 @@
+\hypertarget{classs21_1_1VectorUtils}{}\doxysection{Класс s21\+::Vector\+Utils}
+\label{classs21_1_1VectorUtils}\index{s21::VectorUtils@{s21::VectorUtils}}
+
+
+Класс с утилитами для работы с векторами координат вершин.  
+
+
+
+
+{\ttfamily \#include $<$s21\+\_\+utils\+\_\+vector.\+h$>$}
+
+\doxysubsection*{Открытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static float \mbox{\hyperlink{classs21_1_1VectorUtils_ac49fc34ed4175dbd4755cbf744bb39a2}{get\+Center}} (const std\+::vector$<$ float $>$ \&vector\+Vertexes, int axis)
+\begin{DoxyCompactList}\small\item\em Вычисляет центр вдоль заданной оси для вектора координат вершин. \end{DoxyCompactList}\item 
+static void \mbox{\hyperlink{classs21_1_1VectorUtils_a378926737f1a30066c1c0cfbd9d20c67}{set\+Center}} (std\+::vector$<$ float $>$ \&vector\+Vertexes, int axis, float center)
+\begin{DoxyCompactList}\small\item\em Устанавливает центр вдоль заданной оси для вектора координат вершин. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс с утилитами для работы с векторами координат вершин. 
+
+Этот класс предоставляет статические методы для вычисления центра координат вдоль оси и сдвига координат вершин так, чтобы центр оказался на заданной оси. 
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1VectorUtils_ac49fc34ed4175dbd4755cbf744bb39a2}\label{classs21_1_1VectorUtils_ac49fc34ed4175dbd4755cbf744bb39a2}} 
+\index{s21::VectorUtils@{s21::VectorUtils}!getCenter@{getCenter}}
+\index{getCenter@{getCenter}!s21::VectorUtils@{s21::VectorUtils}}
+\doxysubsubsection{\texorpdfstring{getCenter()}{getCenter()}}
+{\footnotesize\ttfamily float s21\+::\+Vector\+Utils\+::get\+Center (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ float $>$ \&}]{vector\+Vertexes,  }\item[{int}]{axis }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Вычисляет центр вдоль заданной оси для вектора координат вершин. 
+
+Функция находит центр (среднее между минимальным и максимальным значением) вдоль указанной оси для координат, хранящихся в переданном векторе.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em vector\+Vertexes} & Вектор, содержащий координаты вершин. Вершины предполагается хранить последовательно с фиксированным размером измерения (VERTEX\+\_\+\+DIMENSION). \\
+\hline
+{\em axis} & Ось (0 для x, 1 для y, 2 для z и т.\+д.), вдоль которой вычисляется центр. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Вычисленное значение центра вдоль заданной оси. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1VectorUtils_a378926737f1a30066c1c0cfbd9d20c67}\label{classs21_1_1VectorUtils_a378926737f1a30066c1c0cfbd9d20c67}} 
+\index{s21::VectorUtils@{s21::VectorUtils}!setCenter@{setCenter}}
+\index{setCenter@{setCenter}!s21::VectorUtils@{s21::VectorUtils}}
+\doxysubsubsection{\texorpdfstring{setCenter()}{setCenter()}}
+{\footnotesize\ttfamily void s21\+::\+Vector\+Utils\+::set\+Center (\begin{DoxyParamCaption}\item[{std\+::vector$<$ float $>$ \&}]{vector\+Vertexes,  }\item[{int}]{axis,  }\item[{float}]{center }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Устанавливает центр вдоль заданной оси для вектора координат вершин. 
+
+Функция сдвигает координаты вершин вдоль указанной оси так, чтобы их центр совпал с заданным значением.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em vector\+Vertexes} & Вектор, содержащий координаты вершин. Вершины предполагается хранить последовательно с фиксированным размером измерения (VERTEX\+\_\+\+DIMENSION). \\
+\hline
+{\em axis} & Ось (0 для x, 1 для y, 2 для z и т.\+д.), вдоль которой будет установлен новый центр. \\
+\hline
+{\em center} & Новое значение центра вдоль заданной оси. \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/affine/utils/\mbox{\hyperlink{s21__utils__vector_8h}{s21\+\_\+utils\+\_\+vector.\+h}}\item 
+model/affine/utils/\mbox{\hyperlink{s21__utils__vector_8cpp}{s21\+\_\+utils\+\_\+vector.\+cpp}}\end{DoxyCompactItemize}

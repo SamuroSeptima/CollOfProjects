@@ -1,0 +1,115 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.9.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>3D_Viewer created by Abalonem, Casandra and Samurose: Файл model/parser/s21_polygon_parser.cpp</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectlogo"><img alt="Logo" src="doxy_logo.png"/></td>
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">3D_Viewer created by Abalonem, Casandra and Samurose
+   &#160;<span id="projectnumber">2.0</span>
+   </div>
+   <div id="projectbrief">Программа для визуализации каркасной модели в трехмерном пространстве.</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.1 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Поиск','.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_3f14f6767c31cb4a1d22c13c18cc6fc3.html">model</a></li><li class="navelem"><a class="el" href="dir_ab39906a69eb6cf339ffff2fe09da08d.html">parser</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#namespaces">Пространства имен</a>  </div>
+  <div class="headertitle">
+<div class="title">Файл s21_polygon_parser.cpp</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p>Реализация парсера для полигонов, который обрабатывает строки с полигонами.  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &lt;iostream&gt;</code><br />
+<code>#include &quot;<a class="el" href="s21__parser_8h_source.html">s21_parser.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Граф включаемых заголовочных файлов для s21_polygon_parser.cpp:</div>
+<div class="dyncontent">
+<div class="center"><img src="s21__polygon__parser_8cpp__incl.png" border="0" usemap="#amodel_2parser_2s21__polygon__parser_8cpp" alt=""/></div>
+<map name="amodel_2parser_2s21__polygon__parser_8cpp" id="amodel_2parser_2s21__polygon__parser_8cpp">
+<area shape="rect" title="Реализация парсера для полигонов, который обрабатывает строки с полигонами." alt="" coords="110,5,305,47"/>
+<area shape="rect" title=" " alt="" coords="110,95,190,121"/>
+<area shape="rect" href="s21__parser_8h.html" title="Парсер для обработки данных 3D&#45;моделей, включая вершины и полигоны." alt="" coords="214,95,318,121"/>
+<area shape="rect" title=" " alt="" coords="5,177,79,203"/>
+<area shape="rect" title=" " alt="" coords="103,177,178,203"/>
+<area shape="rect" title=" " alt="" coords="160,259,247,285"/>
+<area shape="rect" title=" " alt="" coords="530,177,589,203"/>
+<area shape="rect" title=" " alt="" coords="271,259,333,285"/>
+<area shape="rect" href="s21__constants_8h.html" title="Заголовочный файл, содержащий константы, используемые в проекте." alt="" coords="425,259,632,285"/>
+<area shape="rect" href="s21__vertex__manager_8h.html" title="Реализация класса VertexManager." alt="" coords="303,169,455,211"/>
+<area shape="rect" title=" " alt="" coords="358,259,401,285"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="namespaces"></a>
+Пространства имен</h2></td></tr>
+<tr class="memitem:namespaces21"><td class="memItemLeft" align="right" valign="top"> &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaces21.html">s21</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Реализация парсера для полигонов, который обрабатывает строки с полигонами. </p>
+<p>Этот файл содержит реализацию класса PolygonParser, который предназначен для парсинга строк, содержащих полигоны, извлекая индексы вершин и добавляя их в менеджер вершин. </p>
+</div></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+</small></address>
+</body>
+</html>

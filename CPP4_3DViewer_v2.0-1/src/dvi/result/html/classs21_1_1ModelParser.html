@@ -1,0 +1,246 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.9.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>3D_Viewer created by Abalonem, Casandra and Samurose: Класс s21::ModelParser</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectlogo"><img alt="Logo" src="doxy_logo.png"/></td>
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">3D_Viewer created by Abalonem, Casandra and Samurose
+   &#160;<span id="projectnumber">2.0</span>
+   </div>
+   <div id="projectbrief">Программа для визуализации каркасной модели в трехмерном пространстве.</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.1 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Поиск','.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="namespaces21.html">s21</a></li><li class="navelem"><a class="el" href="classs21_1_1ModelParser.html">ModelParser</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="classs21_1_1ModelParser-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle">
+<div class="title">Класс s21::ModelParser</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="s21__parser_8h_source.html">s21_parser.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф наследования:s21::ModelParser:</div>
+<div class="dyncontent">
+<div class="center"><img src="classs21_1_1ModelParser__inherit__graph.png" border="0" usemap="#as21_1_1ModelParser_inherit__map" alt="Inheritance graph"/></div>
+<map name="as21_1_1ModelParser_inherit__map" id="as21_1_1ModelParser_inherit__map">
+<area shape="rect" title=" " alt="" coords="5,80,139,107"/>
+<area shape="rect" href="classs21_1_1Parser.html" title=" " alt="" coords="25,5,119,32"/>
+</map>
+<center><span class="legend">[<a href="graph_legend.html">см. легенду</a>]</span></center></div>
+<div class="dynheader">
+Граф связей класса s21::ModelParser:</div>
+<div class="dyncontent">
+<div class="center"><img src="classs21_1_1ModelParser__coll__graph.png" border="0" usemap="#as21_1_1ModelParser_coll__map" alt="Collaboration graph"/></div>
+<map name="as21_1_1ModelParser_coll__map" id="as21_1_1ModelParser_coll__map">
+<area shape="rect" title=" " alt="" coords="23,184,156,211"/>
+<area shape="rect" href="classs21_1_1Parser.html" title=" " alt="" coords="29,5,123,32"/>
+<area shape="rect" href="classs21_1_1PolygonParser.html" title=" " alt="" coords="181,95,326,121"/>
+<area shape="rect" href="classs21_1_1VertexParser.html" title=" " alt="" coords="22,95,157,121"/>
+<area shape="rect" href="classs21_1_1VertexManager.html" title="Класс для управления вершинами, полигонами и ребрами 3D&#45;модели." alt="" coords="161,5,313,32"/>
+</map>
+<center><span class="legend">[<a href="graph_legend.html">см. легенду</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a9e8266dbf4dfa04635a815667fccd537"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ModelParser.html#a9e8266dbf4dfa04635a815667fccd537">ModelParser</a> (<a class="el" href="classs21_1_1VertexManager.html">VertexManager</a> &amp;manager)</td></tr>
+<tr class="memdesc:a9e8266dbf4dfa04635a815667fccd537"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор класса <a class="el" href="classs21_1_1ModelParser.html">ModelParser</a>.  <a href="classs21_1_1ModelParser.html#a9e8266dbf4dfa04635a815667fccd537">Подробнее...</a><br /></td></tr>
+<tr class="separator:a9e8266dbf4dfa04635a815667fccd537"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5cacde644e73cf62e472b5783f4ed432"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ModelParser.html#a5cacde644e73cf62e472b5783f4ed432">parseLine</a> (const std::string &amp;line) override</td></tr>
+<tr class="memdesc:a5cacde644e73cf62e472b5783f4ed432"><td class="mdescLeft">&#160;</td><td class="mdescRight">Парсит одну строку данных.  <a href="classs21_1_1ModelParser.html#a5cacde644e73cf62e472b5783f4ed432">Подробнее...</a><br /></td></tr>
+<tr class="separator:a5cacde644e73cf62e472b5783f4ed432"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classs21_1_1Parser"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classs21_1_1Parser')"><img src="closed.png" alt="-"/>&#160;Открытые члены унаследованные от <a class="el" href="classs21_1_1Parser.html">s21::Parser</a></td></tr>
+<tr class="memitem:a3725b2e33181d5071655e14197d1ea3f inherit pub_methods_classs21_1_1Parser"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1Parser.html#a3725b2e33181d5071655e14197d1ea3f">~Parser</a> ()=default</td></tr>
+<tr class="separator:a3725b2e33181d5071655e14197d1ea3f inherit pub_methods_classs21_1_1Parser"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a17bf125d21059a2b8cba4844740057a5 inherit pub_methods_classs21_1_1Parser"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1Parser.html#a17bf125d21059a2b8cba4844740057a5">parseFile</a> (const std::string &amp;path)</td></tr>
+<tr class="memdesc:a17bf125d21059a2b8cba4844740057a5 inherit pub_methods_classs21_1_1Parser"><td class="mdescLeft">&#160;</td><td class="mdescRight">Парсит файл и обрабатывает каждую строку.  <a href="classs21_1_1Parser.html#a17bf125d21059a2b8cba4844740057a5">Подробнее...</a><br /></td></tr>
+<tr class="separator:a17bf125d21059a2b8cba4844740057a5 inherit pub_methods_classs21_1_1Parser"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:ad1e27f38e70dcfa7e406089e864672af"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classs21_1_1VertexParser.html">VertexParser</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ModelParser.html#ad1e27f38e70dcfa7e406089e864672af">vertexParser_</a></td></tr>
+<tr class="separator:ad1e27f38e70dcfa7e406089e864672af"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a86630188dd3107ecf0a716e550818180"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classs21_1_1PolygonParser.html">PolygonParser</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ModelParser.html#a86630188dd3107ecf0a716e550818180">polygonParser_</a></td></tr>
+<tr class="separator:a86630188dd3107ecf0a716e550818180"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">Конструктор(ы)</h2>
+<a id="a9e8266dbf4dfa04635a815667fccd537"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e8266dbf4dfa04635a815667fccd537">&#9670;&nbsp;</a></span>ModelParser()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">s21::ModelParser::ModelParser </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classs21_1_1VertexManager.html">VertexManager</a> &amp;&#160;</td>
+          <td class="paramname"><em>manager</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор класса <a class="el" href="classs21_1_1ModelParser.html">ModelParser</a>. </p>
+<p>Инициализирует объекты парсеров для вершин и полигонов.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">manager</td><td>Менеджер вершин, используемый для добавления данных в модель. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="a5cacde644e73cf62e472b5783f4ed432"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cacde644e73cf62e472b5783f4ed432">&#9670;&nbsp;</a></span>parseLine()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void s21::ModelParser::parseLine </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>line</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Парсит одну строку данных. </p>
+<p>В зависимости от содержимого строки, этот метод вызывает соответствующие парсеры для обработки вершин или полигонов. Если строка начинается с "v ", то вызывается парсер для вершин. Если строка начинается с "f ", то вызывается парсер для полигонов.</p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">line</td><td>Строка данных, которую нужно распарсить. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p>Замещает <a class="el" href="classs21_1_1Parser.html#abca8e9aa0b5a113aa5aa75867b912098">s21::Parser</a>.</p>
+
+</div>
+</div>
+<h2 class="groupheader">Данные класса</h2>
+<a id="a86630188dd3107ecf0a716e550818180"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86630188dd3107ecf0a716e550818180">&#9670;&nbsp;</a></span>polygonParser_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classs21_1_1PolygonParser.html">PolygonParser</a> s21::ModelParser::polygonParser_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad1e27f38e70dcfa7e406089e864672af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1e27f38e70dcfa7e406089e864672af">&#9670;&nbsp;</a></span>vertexParser_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classs21_1_1VertexParser.html">VertexParser</a> s21::ModelParser::vertexParser_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>model/parser/<a class="el" href="s21__parser_8h_source.html">s21_parser.h</a></li>
+<li>model/parser/<a class="el" href="s21__model__parser_8cpp.html">s21_model_parser.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+</small></address>
+</body>
+</html>

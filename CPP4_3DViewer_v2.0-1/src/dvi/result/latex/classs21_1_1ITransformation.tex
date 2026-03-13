@@ -1,0 +1,60 @@
+\hypertarget{classs21_1_1ITransformation}{}\doxysection{Класс s21\+::ITransformation}
+\label{classs21_1_1ITransformation}\index{s21::ITransformation@{s21::ITransformation}}
+
+
+Абстрактный интерфейс для всех типов трансформаций.  
+
+
+
+
+{\ttfamily \#include $<$s21\+\_\+transformation.\+h$>$}
+
+
+
+Граф наследования\+:s21\+::ITransformation\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classs21_1_1ITransformation__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+virtual void \mbox{\hyperlink{classs21_1_1ITransformation_a0789d410d9583e3bddb177a2e80ff048}{apply}} (std\+::vector$<$ float $>$ \&vector\+Vertexes)=0
+\item 
+virtual \mbox{\hyperlink{classs21_1_1ITransformation_ab3d48e807369a57f2a5d4ca053f20d4a}{$\sim$\+ITransformation}} ()=default
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Абстрактный интерфейс для всех типов трансформаций. 
+
+Этот интерфейс определяет метод {\ttfamily apply}, который должен быть реализован в каждом классе, выполняющем определенную трансформацию вершин. 
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1ITransformation_ab3d48e807369a57f2a5d4ca053f20d4a}\label{classs21_1_1ITransformation_ab3d48e807369a57f2a5d4ca053f20d4a}} 
+\index{s21::ITransformation@{s21::ITransformation}!````~ITransformation@{$\sim$ITransformation}}
+\index{````~ITransformation@{$\sim$ITransformation}!s21::ITransformation@{s21::ITransformation}}
+\doxysubsubsection{\texorpdfstring{$\sim$ITransformation()}{~ITransformation()}}
+{\footnotesize\ttfamily virtual s21\+::\+ITransformation\+::$\sim$\+ITransformation (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1ITransformation_a0789d410d9583e3bddb177a2e80ff048}\label{classs21_1_1ITransformation_a0789d410d9583e3bddb177a2e80ff048}} 
+\index{s21::ITransformation@{s21::ITransformation}!apply@{apply}}
+\index{apply@{apply}!s21::ITransformation@{s21::ITransformation}}
+\doxysubsubsection{\texorpdfstring{apply()}{apply()}}
+{\footnotesize\ttfamily virtual void s21\+::\+ITransformation\+::apply (\begin{DoxyParamCaption}\item[{std\+::vector$<$ float $>$ \&}]{vector\+Vertexes }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Замещается в \mbox{\hyperlink{classs21_1_1RotateZ_a77aa5a9f8fc3aaa9eca881cc79f5d7f6}{s21\+::\+RotateZ}}, \mbox{\hyperlink{classs21_1_1RotateY_aa696a724de14f3302aef667627e2b145}{s21\+::\+RotateY}}, \mbox{\hyperlink{classs21_1_1RotateX_aeddf612779a49478d72677a500dd7b99}{s21\+::\+RotateX}}, \mbox{\hyperlink{classs21_1_1Shift_aac05b169f5b62add8d475170ef0add2d}{s21\+::\+Shift}}, \mbox{\hyperlink{classs21_1_1Centralize_a4a09aa6aa7762fdb38c6c63f9e496425}{s21\+::\+Centralize}}, \mbox{\hyperlink{classs21_1_1ChangeScale_a032abc2b5c25032f19dedfca5baccf5b}{s21\+::\+Change\+Scale}} и \mbox{\hyperlink{classs21_1_1Normalize_a237f32de1597ae76d6f0196967d6e7f2}{s21\+::\+Normalize}}.
+
+
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+model/affine/transform/\mbox{\hyperlink{s21__transformation_8h}{s21\+\_\+transformation.\+h}}\end{DoxyCompactItemize}

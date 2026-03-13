@@ -1,0 +1,82 @@
+\hypertarget{classs21_1_1RotateZ}{}\doxysection{Класс s21\+::RotateZ}
+\label{classs21_1_1RotateZ}\index{s21::RotateZ@{s21::RotateZ}}
+
+
+{\ttfamily \#include $<$s21\+\_\+transformation.\+h$>$}
+
+
+
+Граф наследования\+:s21\+::RotateZ\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{classs21_1_1RotateZ__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса s21\+::RotateZ\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{classs21_1_1RotateZ__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1RotateZ_af3d5629a3783039feceb0cbac168f6b0}{RotateZ}} (float angle)
+\begin{DoxyCompactList}\small\item\em Конструктор класса \mbox{\hyperlink{classs21_1_1RotateZ}{RotateZ}}, инициализирующий угол поворота вокруг оси Z. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1RotateZ_a77aa5a9f8fc3aaa9eca881cc79f5d7f6}{apply}} (std\+::vector$<$ float $>$ \&vector\+Vertexes) override
+\begin{DoxyCompactList}\small\item\em Применяет поворот координат вокруг оси Z. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Дополнительные унаследованные члены}
+
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1RotateZ_af3d5629a3783039feceb0cbac168f6b0}\label{classs21_1_1RotateZ_af3d5629a3783039feceb0cbac168f6b0}} 
+\index{s21::RotateZ@{s21::RotateZ}!RotateZ@{RotateZ}}
+\index{RotateZ@{RotateZ}!s21::RotateZ@{s21::RotateZ}}
+\doxysubsubsection{\texorpdfstring{RotateZ()}{RotateZ()}}
+{\footnotesize\ttfamily s21\+::\+Rotate\+Z\+::\+RotateZ (\begin{DoxyParamCaption}\item[{float}]{angle }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса \mbox{\hyperlink{classs21_1_1RotateZ}{RotateZ}}, инициализирующий угол поворота вокруг оси Z. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em angle} & Угол поворота в радианах. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1RotateZ_a77aa5a9f8fc3aaa9eca881cc79f5d7f6}\label{classs21_1_1RotateZ_a77aa5a9f8fc3aaa9eca881cc79f5d7f6}} 
+\index{s21::RotateZ@{s21::RotateZ}!apply@{apply}}
+\index{apply@{apply}!s21::RotateZ@{s21::RotateZ}}
+\doxysubsubsection{\texorpdfstring{apply()}{apply()}}
+{\footnotesize\ttfamily void s21\+::\+Rotate\+Z\+::apply (\begin{DoxyParamCaption}\item[{std\+::vector$<$ float $>$ \&}]{vector\+Vertexes }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Применяет поворот координат вокруг оси Z. 
+
+Функция изменяет координаты вершин, вращая их вокруг оси Z на заданный угол. Для вычислений используются предвычисленные значения косинуса и синуса угла поворота. Вращение затрагивает только координаты X и Y.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em vector\+Vertexes} & Вектор, содержащий координаты вершин. Вершины предполагается хранить последовательно с фиксированным размером измерения (VERTEX\+\_\+\+DIMENSION). \\
+\hline
+\end{DoxyParams}
+
+
+Замещает \mbox{\hyperlink{classs21_1_1ITransformation_a0789d410d9583e3bddb177a2e80ff048}{s21\+::\+ITransformation}}.
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/affine/transform/\mbox{\hyperlink{s21__transformation_8h}{s21\+\_\+transformation.\+h}}\item 
+model/affine/transform/\mbox{\hyperlink{s21__transform__rotate__z_8cpp}{s21\+\_\+transform\+\_\+rotate\+\_\+z.\+cpp}}\end{DoxyCompactItemize}

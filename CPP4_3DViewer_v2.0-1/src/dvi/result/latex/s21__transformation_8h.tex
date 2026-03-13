@@ -1,0 +1,59 @@
+\hypertarget{s21__transformation_8h}{}\doxysection{Файл model/affine/transform/s21\+\_\+transformation.h}
+\label{s21__transformation_8h}\index{model/affine/transform/s21\_transformation.h@{model/affine/transform/s21\_transformation.h}}
+
+
+Заголовочный файл, содержащий объявления классов для трансформаций (поворот, сдвиг, масштабирование, нормализация, централизатор) вершин.  
+
+
+{\ttfamily \#include $<$cmath$>$}\newline
+{\ttfamily \#include $<$vector$>$}\newline
+{\ttfamily \#include \char`\"{}../../constants/s21\+\_\+constants.\+h\char`\"{}}\newline
+{\ttfamily \#include \char`\"{}../utils/s21\+\_\+utils\+\_\+vector.\+h\char`\"{}}\newline
+Граф включаемых заголовочных файлов для s21\+\_\+transformation.\+h\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{s21__transformation_8h__incl}
+\end{center}
+\end{figure}
+Граф файлов, в которые включается этот файл\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{s21__transformation_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classs21_1_1ITransformation}{s21\+::\+ITransformation}}
+\begin{DoxyCompactList}\small\item\em Абстрактный интерфейс для всех типов трансформаций. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1Normalize}{s21\+::\+Normalize}}
+\begin{DoxyCompactList}\small\item\em Класс для нормализации вершин. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1ChangeScale}{s21\+::\+Change\+Scale}}
+\begin{DoxyCompactList}\small\item\em Класс для масштабирования вершин. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1Centralize}{s21\+::\+Centralize}}
+\begin{DoxyCompactList}\small\item\em Класс для центрирования вершин. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1Shift}{s21\+::\+Shift}}
+\begin{DoxyCompactList}\small\item\em Класс для сдвига вершин. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1Rotate}{s21\+::\+Rotate}}
+\begin{DoxyCompactList}\small\item\em Абстрактный класс для поворота вершин. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1RotateX}{s21\+::\+RotateX}}
+\begin{DoxyCompactList}\small\item\em Класс для поворота вершин вокруг оси X. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1RotateY}{s21\+::\+RotateY}}
+\begin{DoxyCompactList}\small\item\em Класс для поворота вершин вокруг оси Y. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1RotateZ}{s21\+::\+RotateZ}}
+\end{DoxyCompactItemize}
+\doxysubsection*{Пространства имен}
+\begin{DoxyCompactItemize}
+\item 
+ \mbox{\hyperlink{namespaces21}{s21}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Заголовочный файл, содержащий объявления классов для трансформаций (поворот, сдвиг, масштабирование, нормализация, централизатор) вершин. 
+
+Этот файл предоставляет интерфейсы и классы, которые выполняют различные трансформации вершин в 3D пространстве, включая повороты вокруг осей X, Y и Z, сдвиг, масштабирование и нормализацию. 

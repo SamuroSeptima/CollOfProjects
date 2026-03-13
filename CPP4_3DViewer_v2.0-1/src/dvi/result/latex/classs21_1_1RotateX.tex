@@ -1,0 +1,92 @@
+\hypertarget{classs21_1_1RotateX}{}\doxysection{Класс s21\+::RotateX}
+\label{classs21_1_1RotateX}\index{s21::RotateX@{s21::RotateX}}
+
+
+Класс для поворота вершин вокруг оси X.  
+
+
+
+
+{\ttfamily \#include $<$s21\+\_\+transformation.\+h$>$}
+
+
+
+Граф наследования\+:s21\+::RotateX\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{classs21_1_1RotateX__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса s21\+::RotateX\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{classs21_1_1RotateX__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1RotateX_a44424c0ed8c6e4a4adeab4fb184889b6}{RotateX}} (float angle)
+\begin{DoxyCompactList}\small\item\em Конструктор класса \mbox{\hyperlink{classs21_1_1RotateX}{RotateX}}, инициализирующий угол поворота вокруг оси X. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1RotateX_aeddf612779a49478d72677a500dd7b99}{apply}} (std\+::vector$<$ float $>$ \&vector\+Vertexes) override
+\begin{DoxyCompactList}\small\item\em Применяет поворот координат вокруг оси X. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Дополнительные унаследованные члены}
+
+
+\doxysubsection{Подробное описание}
+Класс для поворота вершин вокруг оси X. 
+
+Выполняет поворот всех вершин вокруг оси X на заданный угол. 
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1RotateX_a44424c0ed8c6e4a4adeab4fb184889b6}\label{classs21_1_1RotateX_a44424c0ed8c6e4a4adeab4fb184889b6}} 
+\index{s21::RotateX@{s21::RotateX}!RotateX@{RotateX}}
+\index{RotateX@{RotateX}!s21::RotateX@{s21::RotateX}}
+\doxysubsubsection{\texorpdfstring{RotateX()}{RotateX()}}
+{\footnotesize\ttfamily s21\+::\+Rotate\+X\+::\+RotateX (\begin{DoxyParamCaption}\item[{float}]{angle }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса \mbox{\hyperlink{classs21_1_1RotateX}{RotateX}}, инициализирующий угол поворота вокруг оси X. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em angle} & Угол поворота в радианах. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1RotateX_aeddf612779a49478d72677a500dd7b99}\label{classs21_1_1RotateX_aeddf612779a49478d72677a500dd7b99}} 
+\index{s21::RotateX@{s21::RotateX}!apply@{apply}}
+\index{apply@{apply}!s21::RotateX@{s21::RotateX}}
+\doxysubsubsection{\texorpdfstring{apply()}{apply()}}
+{\footnotesize\ttfamily void s21\+::\+Rotate\+X\+::apply (\begin{DoxyParamCaption}\item[{std\+::vector$<$ float $>$ \&}]{vector\+Vertexes }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Применяет поворот координат вокруг оси X. 
+
+Функция изменяет координаты вершин, вращая их вокруг оси X на заданный угол. Для вычислений используются предвычисленные значения косинуса и синуса угла поворота. Вращение затрагивает только координаты Y и Z.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em vector\+Vertexes} & Вектор, содержащий координаты вершин. Вершины предполагается хранить последовательно с фиксированным размером измерения (VERTEX\+\_\+\+DIMENSION). \\
+\hline
+\end{DoxyParams}
+
+
+Замещает \mbox{\hyperlink{classs21_1_1ITransformation_a0789d410d9583e3bddb177a2e80ff048}{s21\+::\+ITransformation}}.
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/affine/transform/\mbox{\hyperlink{s21__transformation_8h}{s21\+\_\+transformation.\+h}}\item 
+model/affine/transform/\mbox{\hyperlink{s21__transform__rotate__x_8cpp}{s21\+\_\+transform\+\_\+rotate\+\_\+x.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,105 @@
+\hypertarget{classs21_1_1ModelParser}{}\doxysection{Класс s21\+::Model\+Parser}
+\label{classs21_1_1ModelParser}\index{s21::ModelParser@{s21::ModelParser}}
+
+
+{\ttfamily \#include $<$s21\+\_\+parser.\+h$>$}
+
+
+
+Граф наследования\+:s21\+::Model\+Parser\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=180pt]{classs21_1_1ModelParser__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса s21\+::Model\+Parser\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=321pt]{classs21_1_1ModelParser__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1ModelParser_a9e8266dbf4dfa04635a815667fccd537}{Model\+Parser}} (\mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}} \&manager)
+\begin{DoxyCompactList}\small\item\em Конструктор класса \mbox{\hyperlink{classs21_1_1ModelParser}{Model\+Parser}}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ModelParser_a5cacde644e73cf62e472b5783f4ed432}{parse\+Line}} (const std\+::string \&line) override
+\begin{DoxyCompactList}\small\item\em Парсит одну строку данных. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1VertexParser}{Vertex\+Parser}} \mbox{\hyperlink{classs21_1_1ModelParser_ad1e27f38e70dcfa7e406089e864672af}{vertex\+Parser\+\_\+}}
+\item 
+\mbox{\hyperlink{classs21_1_1PolygonParser}{Polygon\+Parser}} \mbox{\hyperlink{classs21_1_1ModelParser_a86630188dd3107ecf0a716e550818180}{polygon\+Parser\+\_\+}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1ModelParser_a9e8266dbf4dfa04635a815667fccd537}\label{classs21_1_1ModelParser_a9e8266dbf4dfa04635a815667fccd537}} 
+\index{s21::ModelParser@{s21::ModelParser}!ModelParser@{ModelParser}}
+\index{ModelParser@{ModelParser}!s21::ModelParser@{s21::ModelParser}}
+\doxysubsubsection{\texorpdfstring{ModelParser()}{ModelParser()}}
+{\footnotesize\ttfamily s21\+::\+Model\+Parser\+::\+Model\+Parser (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}} \&}]{manager }\end{DoxyParamCaption})}
+
+
+
+Конструктор класса \mbox{\hyperlink{classs21_1_1ModelParser}{Model\+Parser}}. 
+
+Инициализирует объекты парсеров для вершин и полигонов.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em manager} & Менеджер вершин, используемый для добавления данных в модель. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1ModelParser_a5cacde644e73cf62e472b5783f4ed432}\label{classs21_1_1ModelParser_a5cacde644e73cf62e472b5783f4ed432}} 
+\index{s21::ModelParser@{s21::ModelParser}!parseLine@{parseLine}}
+\index{parseLine@{parseLine}!s21::ModelParser@{s21::ModelParser}}
+\doxysubsubsection{\texorpdfstring{parseLine()}{parseLine()}}
+{\footnotesize\ttfamily void s21\+::\+Model\+Parser\+::parse\+Line (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{line }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Парсит одну строку данных. 
+
+В зависимости от содержимого строки, этот метод вызывает соответствующие парсеры для обработки вершин или полигонов. Если строка начинается с \char`\"{}v \char`\"{}, то вызывается парсер для вершин. Если строка начинается с \char`\"{}f \char`\"{}, то вызывается парсер для полигонов.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em line} & Строка данных, которую нужно распарсить. \\
+\hline
+\end{DoxyParams}
+
+
+Замещает \mbox{\hyperlink{classs21_1_1Parser_abca8e9aa0b5a113aa5aa75867b912098}{s21\+::\+Parser}}.
+
+
+
+\doxysubsection{Данные класса}
+\mbox{\Hypertarget{classs21_1_1ModelParser_a86630188dd3107ecf0a716e550818180}\label{classs21_1_1ModelParser_a86630188dd3107ecf0a716e550818180}} 
+\index{s21::ModelParser@{s21::ModelParser}!polygonParser\_@{polygonParser\_}}
+\index{polygonParser\_@{polygonParser\_}!s21::ModelParser@{s21::ModelParser}}
+\doxysubsubsection{\texorpdfstring{polygonParser\_}{polygonParser\_}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classs21_1_1PolygonParser}{Polygon\+Parser}} s21\+::\+Model\+Parser\+::polygon\+Parser\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classs21_1_1ModelParser_ad1e27f38e70dcfa7e406089e864672af}\label{classs21_1_1ModelParser_ad1e27f38e70dcfa7e406089e864672af}} 
+\index{s21::ModelParser@{s21::ModelParser}!vertexParser\_@{vertexParser\_}}
+\index{vertexParser\_@{vertexParser\_}!s21::ModelParser@{s21::ModelParser}}
+\doxysubsubsection{\texorpdfstring{vertexParser\_}{vertexParser\_}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classs21_1_1VertexParser}{Vertex\+Parser}} s21\+::\+Model\+Parser\+::vertex\+Parser\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/parser/\mbox{\hyperlink{s21__parser_8h}{s21\+\_\+parser.\+h}}\item 
+model/parser/\mbox{\hyperlink{s21__model__parser_8cpp}{s21\+\_\+model\+\_\+parser.\+cpp}}\end{DoxyCompactItemize}

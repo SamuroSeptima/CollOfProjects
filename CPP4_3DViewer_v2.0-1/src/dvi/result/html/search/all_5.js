@@ -1,0 +1,11 @@
+var searchData=
+[
+  ['getcenter_25',['getCenter',['../classs21_1_1VectorUtils.html#ac49fc34ed4175dbd4755cbf744bb39a2',1,'s21::VectorUtils']]],
+  ['getcountedges_26',['getCountEdges',['../classs21_1_1ObjectModel.html#a60f180fcee26250874615c68c8bb1ec8',1,'s21::ObjectModel::getCountEdges()'],['../classs21_1_1VertexManager.html#a99acbc17466c48934a691d56ab83472f',1,'s21::VertexManager::getCountEdges()'],['../classs21_1_1ObjectController.html#a70a242526a727dec50b8d057cd6f92b3',1,'s21::ObjectController::getCountEdges()']]],
+  ['getcountpolygons_27',['getCountPolygons',['../classs21_1_1ObjectModel.html#abc298ed94d28c4bbd6b347a1da1cb66c',1,'s21::ObjectModel::getCountPolygons()'],['../classs21_1_1VertexManager.html#a06a5e9bc85212cd9d16d38113df1f9ef',1,'s21::VertexManager::getCountPolygons()'],['../classs21_1_1ObjectController.html#a2488d238fe5aa7ee0d3b57d336b27e78',1,'s21::ObjectController::getCountPolygons()']]],
+  ['getcountvertexes_28',['getCountVertexes',['../classs21_1_1VertexManager.html#ab9aaa20fde6b3d8edcd3b8b857482e7c',1,'s21::VertexManager::getCountVertexes()'],['../classs21_1_1ObjectController.html#aef9f86e0ee85b7d842e26c735bd2eff6',1,'s21::ObjectController::getCountVertexes()'],['../classs21_1_1ObjectModel.html#a2ffd97d4e3b1f85c633b779061b09a65',1,'s21::ObjectModel::getCountVertexes() const']]],
+  ['getinstance_29',['getInstance',['../classs21_1_1ObjectModel.html#a64679cf2fcd28a7cc75e22f6139a1cca',1,'s21::ObjectModel']]],
+  ['getpolygons_30',['getPolygons',['../classs21_1_1ObjectModel.html#a2f9840abc4f8075d67f04d4d6195d2c2',1,'s21::ObjectModel::getPolygons()'],['../classs21_1_1VertexManager.html#aff282747402fd991d90c318137ecd311',1,'s21::VertexManager::getPolygons()'],['../classs21_1_1ObjectController.html#a47a424b0148e04522e2ef2bfeaeb42fc',1,'s21::ObjectController::getPolygons()']]],
+  ['getvertexes_31',['getVertexes',['../classs21_1_1ObjectModel.html#ae37b597d5a172c07ef3aaf2227314008',1,'s21::ObjectModel::getVertexes()'],['../classs21_1_1ObjectController.html#aab49c63d71dc6a8094fcdf97a3b2afe5',1,'s21::ObjectController::getVertexes()']]],
+  ['getvertices_32',['getVertices',['../classs21_1_1VertexManager.html#affceb1601ffb18bbc943c1bcff2cf02d',1,'s21::VertexManager']]]
+];

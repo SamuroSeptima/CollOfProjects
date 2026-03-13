@@ -1,0 +1,71 @@
+\hypertarget{classs21_1_1Centralize}{}\doxysection{Класс s21\+::Centralize}
+\label{classs21_1_1Centralize}\index{s21::Centralize@{s21::Centralize}}
+
+
+Класс для центрирования вершин.  
+
+
+
+
+{\ttfamily \#include $<$s21\+\_\+transformation.\+h$>$}
+
+
+
+Граф наследования\+:s21\+::Centralize\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{classs21_1_1Centralize__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса s21\+::Centralize\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{classs21_1_1Centralize__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classs21_1_1Centralize_a4a09aa6aa7762fdb38c6c63f9e496425}{apply}} (std\+::vector$<$ float $>$ \&vector\+Vertexes) override
+\begin{DoxyCompactList}\small\item\em Централизует координаты вершин, смещая их так, чтобы центр оказался в начале координат (0, 0, 0). \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для центрирования вершин. 
+
+Централизует все вершины, устанавливая их центр в начало координат (0, 0, 0). 
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1Centralize_a4a09aa6aa7762fdb38c6c63f9e496425}\label{classs21_1_1Centralize_a4a09aa6aa7762fdb38c6c63f9e496425}} 
+\index{s21::Centralize@{s21::Centralize}!apply@{apply}}
+\index{apply@{apply}!s21::Centralize@{s21::Centralize}}
+\doxysubsubsection{\texorpdfstring{apply()}{apply()}}
+{\footnotesize\ttfamily void s21\+::\+Centralize\+::apply (\begin{DoxyParamCaption}\item[{std\+::vector$<$ float $>$ \&}]{vector\+Vertexes }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Централизует координаты вершин, смещая их так, чтобы центр оказался в начале координат (0, 0, 0). 
+
+Функция последовательно вызывает утилиту для установки центра на каждой из осей (X, Y, Z), чтобы выровнять координаты вершин относительно начала координат.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em vector\+Vertexes} & Вектор, содержащий координаты вершин. Вершины предполагается хранить последовательно с фиксированным размером измерения (VERTEX\+\_\+\+DIMENSION). \\
+\hline
+\end{DoxyParams}
+
+
+Замещает \mbox{\hyperlink{classs21_1_1ITransformation_a0789d410d9583e3bddb177a2e80ff048}{s21\+::\+ITransformation}}.
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/affine/transform/\mbox{\hyperlink{s21__transformation_8h}{s21\+\_\+transformation.\+h}}\item 
+model/affine/transform/\mbox{\hyperlink{s21__transform__centralize_8cpp}{s21\+\_\+transform\+\_\+centralize.\+cpp}}\end{DoxyCompactItemize}

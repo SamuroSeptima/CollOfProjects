@@ -1,0 +1,75 @@
+\hypertarget{classs21_1_1Parser}{}\doxysection{Класс s21\+::Parser}
+\label{classs21_1_1Parser}\index{s21::Parser@{s21::Parser}}
+
+
+{\ttfamily \#include $<$s21\+\_\+parser.\+h$>$}
+
+
+
+Граф наследования\+:s21\+::Parser\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classs21_1_1Parser__inherit__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+virtual \mbox{\hyperlink{classs21_1_1Parser_a3725b2e33181d5071655e14197d1ea3f}{$\sim$\+Parser}} ()=default
+\item 
+virtual void \mbox{\hyperlink{classs21_1_1Parser_abca8e9aa0b5a113aa5aa75867b912098}{parse\+Line}} (const std\+::string \&line)=0
+\item 
+void \mbox{\hyperlink{classs21_1_1Parser_a17bf125d21059a2b8cba4844740057a5}{parse\+File}} (const std\+::string \&path)
+\begin{DoxyCompactList}\small\item\em Парсит файл и обрабатывает каждую строку. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1Parser_a3725b2e33181d5071655e14197d1ea3f}\label{classs21_1_1Parser_a3725b2e33181d5071655e14197d1ea3f}} 
+\index{s21::Parser@{s21::Parser}!````~Parser@{$\sim$Parser}}
+\index{````~Parser@{$\sim$Parser}!s21::Parser@{s21::Parser}}
+\doxysubsubsection{\texorpdfstring{$\sim$Parser()}{~Parser()}}
+{\footnotesize\ttfamily virtual s21\+::\+Parser\+::$\sim$\+Parser (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1Parser_a17bf125d21059a2b8cba4844740057a5}\label{classs21_1_1Parser_a17bf125d21059a2b8cba4844740057a5}} 
+\index{s21::Parser@{s21::Parser}!parseFile@{parseFile}}
+\index{parseFile@{parseFile}!s21::Parser@{s21::Parser}}
+\doxysubsubsection{\texorpdfstring{parseFile()}{parseFile()}}
+{\footnotesize\ttfamily void s21\+::\+Parser\+::parse\+File (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{path }\end{DoxyParamCaption})}
+
+
+
+Парсит файл и обрабатывает каждую строку. 
+
+Метод открывает файл по указанному пути, считывает его содержимое построчно и передает каждую строку методу {\ttfamily parse\+Line} для дальнейшей обработки. Если файл не может быть открыт, выбрасывается исключение.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em path} & Путь к файлу, который нужно распарсить. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::runtime\+\_\+error} & Если файл не может быть открыт. \\
+\hline
+\end{DoxyExceptions}
+\mbox{\Hypertarget{classs21_1_1Parser_abca8e9aa0b5a113aa5aa75867b912098}\label{classs21_1_1Parser_abca8e9aa0b5a113aa5aa75867b912098}} 
+\index{s21::Parser@{s21::Parser}!parseLine@{parseLine}}
+\index{parseLine@{parseLine}!s21::Parser@{s21::Parser}}
+\doxysubsubsection{\texorpdfstring{parseLine()}{parseLine()}}
+{\footnotesize\ttfamily virtual void s21\+::\+Parser\+::parse\+Line (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{line }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Замещается в \mbox{\hyperlink{classs21_1_1ModelParser_a5cacde644e73cf62e472b5783f4ed432}{s21\+::\+Model\+Parser}}, \mbox{\hyperlink{classs21_1_1PolygonParser_a257f135ea234ddb4fee8d68fdcab72b7}{s21\+::\+Polygon\+Parser}} и \mbox{\hyperlink{classs21_1_1VertexParser_a6b5db41ec763777f65db7e57d989fea2}{s21\+::\+Vertex\+Parser}}.
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/parser/\mbox{\hyperlink{s21__parser_8h}{s21\+\_\+parser.\+h}}\item 
+model/parser/\mbox{\hyperlink{s21__parser_8cpp}{s21\+\_\+parser.\+cpp}}\end{DoxyCompactItemize}

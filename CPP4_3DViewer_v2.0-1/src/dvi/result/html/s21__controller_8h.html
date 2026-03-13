@@ -1,0 +1,143 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.9.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>3D_Viewer created by Abalonem, Casandra and Samurose: Файл controller/s21_controller.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectlogo"><img alt="Logo" src="doxy_logo.png"/></td>
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">3D_Viewer created by Abalonem, Casandra and Samurose
+   &#160;<span id="projectnumber">2.0</span>
+   </div>
+   <div id="projectbrief">Программа для визуализации каркасной модели в трехмерном пространстве.</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.1 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Поиск','.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_d3bff1ab3a40b4e5d0775c67ace1b0da.html">controller</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Классы</a> &#124;
+<a href="#namespaces">Пространства имен</a>  </div>
+  <div class="headertitle">
+<div class="title">Файл s21_controller.h</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p>Заголовочный файл контроллера объекта.  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &lt;string&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+<code>#include &quot;<a class="el" href="s21__object__model_8h_source.html">../model/object/s21_object_model.h</a>&quot;</code><br />
+<code>#include &quot;../view/qt/s21_view.h&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Граф включаемых заголовочных файлов для s21_controller.h:</div>
+<div class="dyncontent">
+<div class="center"><img src="s21__controller_8h__incl.png" border="0" usemap="#acontroller_2s21__controller_8h" alt=""/></div>
+<map name="acontroller_2s21__controller_8h" id="acontroller_2s21__controller_8h">
+<area shape="rect" title="Заголовочный файл контроллера объекта." alt="" coords="822,5,1012,32"/>
+<area shape="rect" title=" " alt="" coords="501,326,560,353"/>
+<area shape="rect" title=" " alt="" coords="766,415,828,442"/>
+<area shape="rect" href="s21__object__model_8h.html" title="Класс для работы с 3D&#45;моделью, которая управляет вершинами и полигонами." alt="" coords="704,80,850,121"/>
+<area shape="rect" title=" " alt="" coords="1038,87,1196,114"/>
+<area shape="rect" href="s21__affine_8h.html" title="Заголовочный файл, предоставляющий класс для применения аффинных преобразований." alt="" coords="757,169,912,196"/>
+<area shape="rect" href="s21__transformation_8h.html" title="Заголовочный файл, содержащий объявления классов для трансформаций (поворот, сдвиг,..." alt="" coords="632,244,861,271"/>
+<area shape="rect" href="s21__parser_8h.html" title="Парсер для обработки данных 3D&#45;моделей, включая вершины и полигоны." alt="" coords="275,244,436,271"/>
+<area shape="rect" href="s21__vertex__manager_8h.html" title="Реализация класса VertexManager." alt="" coords="26,319,178,360"/>
+<area shape="rect" href="s21__validator_8h.html" title="Класс для проверки валидности данных 3D&#45;модели." alt="" coords="1037,326,1240,353"/>
+<area shape="rect" title=" " alt="" coords="852,415,915,442"/>
+<area shape="rect" href="s21__constants_8h.html" title="Заголовочный файл, содержащий константы, используемые в проекте." alt="" coords="529,408,665,449"/>
+<area shape="rect" href="s21__utils__vector_8h.html" title=" " alt="" coords="635,319,759,360"/>
+<area shape="rect" title=" " alt="" coords="14,415,100,442"/>
+<area shape="rect" title=" " alt="" coords="254,326,327,353"/>
+<area shape="rect" title=" " alt="" coords="352,326,426,353"/>
+<area shape="rect" title=" " alt="" coords="125,415,168,442"/>
+<area shape="rect" title=" " alt="" coords="1048,415,1133,442"/>
+<area shape="rect" title=" " alt="" coords="1158,415,1212,442"/>
+</map>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Граф файлов, в которые включается этот файл:</div>
+<div class="dyncontent">
+<div class="center"><img src="s21__controller_8h__dep__incl.png" border="0" usemap="#acontroller_2s21__controller_8hdep" alt=""/></div>
+<map name="acontroller_2s21__controller_8hdep" id="acontroller_2s21__controller_8hdep">
+<area shape="rect" title="Заголовочный файл контроллера объекта." alt="" coords="13,5,204,32"/>
+<area shape="rect" href="s21__controller_8cpp.html" title="Реализация методов класса ObjectController." alt="" coords="5,80,212,107"/>
+</map>
+</div>
+</div>
+<p><a href="s21__controller_8h_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html">s21::ObjectController</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Класс-контроллер для управления 3D-моделью и её представлением.  <a href="classs21_1_1ObjectController.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="namespaces"></a>
+Пространства имен</h2></td></tr>
+<tr class="memitem:namespaces21"><td class="memItemLeft" align="right" valign="top"> &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaces21.html">s21</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Заголовочный файл контроллера объекта. </p>
+<p>Этот файл содержит объявление класса <code>ObjectController</code>, который управляет моделью объекта и взаимодействует с представлением. Контроллер предоставляет функции для загрузки модели, управления её положением, поворотом, масштабом и получения информации о модели. </p>
+</div></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+</small></address>
+</body>
+</html>

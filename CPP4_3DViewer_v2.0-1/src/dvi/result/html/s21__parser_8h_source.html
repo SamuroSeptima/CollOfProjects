@@ -1,0 +1,156 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.9.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>3D_Viewer created by Abalonem, Casandra and Samurose: Исходный файл model/parser/s21_parser.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectlogo"><img alt="Logo" src="doxy_logo.png"/></td>
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">3D_Viewer created by Abalonem, Casandra and Samurose
+   &#160;<span id="projectnumber">2.0</span>
+   </div>
+   <div id="projectbrief">Программа для визуализации каркасной модели в трехмерном пространстве.</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.1 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Поиск','.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_3f14f6767c31cb4a1d22c13c18cc6fc3.html">model</a></li><li class="navelem"><a class="el" href="dir_ab39906a69eb6cf339ffff2fe09da08d.html">parser</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle">
+<div class="title">s21_parser.h</div>  </div>
+</div><!--header-->
+<div class="contents">
+<a href="s21__parser_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a name="l00001"></a><span class="lineno">    1</span>&#160; </div>
+<div class="line"><a name="l00010"></a><span class="lineno">   10</span>&#160;<span class="preprocessor">#ifndef S21_PARSER_H_</span></div>
+<div class="line"><a name="l00011"></a><span class="lineno">   11</span>&#160;<span class="preprocessor">#define S21_PARSER_H_</span></div>
+<div class="line"><a name="l00012"></a><span class="lineno">   12</span>&#160; </div>
+<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;<span class="preprocessor">#include &lt;fstream&gt;</span></div>
+<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;<span class="preprocessor">#include &lt;sstream&gt;</span></div>
+<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;<span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
+<div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160;<span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a name="l00017"></a><span class="lineno">   17</span>&#160;<span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a name="l00018"></a><span class="lineno">   18</span>&#160; </div>
+<div class="line"><a name="l00019"></a><span class="lineno">   19</span>&#160;<span class="preprocessor">#include &quot;../constants/s21_constants.h&quot;</span></div>
+<div class="line"><a name="l00020"></a><span class="lineno">   20</span>&#160;<span class="preprocessor">#include &quot;../vertex/s21_vertex_manager.h&quot;</span></div>
+<div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160; </div>
+<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160;<span class="keyword">namespace </span><a class="code" href="namespaces21.html">s21</a> {</div>
+<div class="line"><a name="l00023"></a><span class="lineno"><a class="line" href="classs21_1_1Parser.html">   23</a></span>&#160;<span class="keyword">class </span><a class="code" href="classs21_1_1Parser.html">Parser</a> {</div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160; <span class="keyword">public</span>:</div>
+<div class="line"><a name="l00025"></a><span class="lineno"><a class="line" href="classs21_1_1Parser.html#a3725b2e33181d5071655e14197d1ea3f">   25</a></span>&#160;  <span class="keyword">virtual</span> <a class="code" href="classs21_1_1Parser.html#a3725b2e33181d5071655e14197d1ea3f">~Parser</a>() = <span class="keywordflow">default</span>;</div>
+<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160; </div>
+<div class="line"><a name="l00027"></a><span class="lineno"><a class="line" href="classs21_1_1Parser.html#abca8e9aa0b5a113aa5aa75867b912098">   27</a></span>&#160;  <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code" href="classs21_1_1Parser.html#abca8e9aa0b5a113aa5aa75867b912098">parseLine</a>(<span class="keyword">const</span> std::string &amp;line) = 0;</div>
+<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160; </div>
+<div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="classs21_1_1Parser.html#a17bf125d21059a2b8cba4844740057a5">parseFile</a>(<span class="keyword">const</span> std::string &amp;path);</div>
+<div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;};</div>
+<div class="line"><a name="l00031"></a><span class="lineno">   31</span>&#160; </div>
+<div class="line"><a name="l00032"></a><span class="lineno"><a class="line" href="classs21_1_1VertexParser.html">   32</a></span>&#160;<span class="keyword">class </span><a class="code" href="classs21_1_1VertexParser.html">VertexParser</a> : <span class="keyword">public</span> <a class="code" href="classs21_1_1Parser.html">Parser</a> {</div>
+<div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160; <span class="keyword">public</span>:</div>
+<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;  <span class="keyword">explicit</span> <a class="code" href="classs21_1_1VertexParser.html#adc41e22d63d51ca9df65782ee28b0880">VertexParser</a>(<a class="code" href="classs21_1_1VertexManager.html">VertexManager</a> &amp;manager);</div>
+<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160; </div>
+<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="classs21_1_1VertexParser.html#a6b5db41ec763777f65db7e57d989fea2">parseLine</a>(<span class="keyword">const</span> std::string &amp;line) <span class="keyword">override</span>;</div>
+<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160; </div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160; <span class="keyword">private</span>:</div>
+<div class="line"><a name="l00039"></a><span class="lineno"><a class="line" href="classs21_1_1VertexParser.html#a6022077e4399276c409fc6ad35a3c006">   39</a></span>&#160;  <a class="code" href="classs21_1_1VertexManager.html">VertexManager</a> &amp;<a class="code" href="classs21_1_1VertexParser.html#a6022077e4399276c409fc6ad35a3c006">manager_</a>;</div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;};</div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160; </div>
+<div class="line"><a name="l00042"></a><span class="lineno"><a class="line" href="classs21_1_1PolygonParser.html">   42</a></span>&#160;<span class="keyword">class </span><a class="code" href="classs21_1_1PolygonParser.html">PolygonParser</a> : <span class="keyword">public</span> <a class="code" href="classs21_1_1Parser.html">Parser</a> {</div>
+<div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160; <span class="keyword">public</span>:</div>
+<div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;  <span class="keyword">explicit</span> <a class="code" href="classs21_1_1PolygonParser.html#acd250516cf54c2ba6b85c1b54eaa69c0">PolygonParser</a>(<a class="code" href="classs21_1_1VertexManager.html">VertexManager</a> &amp;manager);</div>
+<div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160; </div>
+<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="classs21_1_1PolygonParser.html#a257f135ea234ddb4fee8d68fdcab72b7">parseLine</a>(<span class="keyword">const</span> std::string &amp;line) <span class="keyword">override</span>;</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160; </div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160; <span class="keyword">private</span>:</div>
+<div class="line"><a name="l00049"></a><span class="lineno"><a class="line" href="classs21_1_1PolygonParser.html#ac90d2dd6ff6b0d4ed5ed95ff2de577a7">   49</a></span>&#160;  <a class="code" href="classs21_1_1VertexManager.html">VertexManager</a> &amp;<a class="code" href="classs21_1_1PolygonParser.html#ac90d2dd6ff6b0d4ed5ed95ff2de577a7">manager_</a>;</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;};</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160; </div>
+<div class="line"><a name="l00052"></a><span class="lineno"><a class="line" href="classs21_1_1ModelParser.html">   52</a></span>&#160;<span class="keyword">class </span><a class="code" href="classs21_1_1ModelParser.html">ModelParser</a> : <span class="keyword">public</span> <a class="code" href="classs21_1_1Parser.html">Parser</a> {</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160; <span class="keyword">public</span>:</div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;  <a class="code" href="classs21_1_1ModelParser.html#a9e8266dbf4dfa04635a815667fccd537">ModelParser</a>(<a class="code" href="classs21_1_1VertexManager.html">VertexManager</a> &amp;manager);</div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160; </div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="classs21_1_1ModelParser.html#a5cacde644e73cf62e472b5783f4ed432">parseLine</a>(<span class="keyword">const</span> std::string &amp;line) <span class="keyword">override</span>;</div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160; </div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160; <span class="keyword">private</span>:</div>
+<div class="line"><a name="l00059"></a><span class="lineno"><a class="line" href="classs21_1_1ModelParser.html#ad1e27f38e70dcfa7e406089e864672af">   59</a></span>&#160;  <a class="code" href="classs21_1_1VertexParser.html">VertexParser</a> <a class="code" href="classs21_1_1ModelParser.html#ad1e27f38e70dcfa7e406089e864672af">vertexParser_</a>;</div>
+<div class="line"><a name="l00060"></a><span class="lineno"><a class="line" href="classs21_1_1ModelParser.html#a86630188dd3107ecf0a716e550818180">   60</a></span>&#160;  <a class="code" href="classs21_1_1PolygonParser.html">PolygonParser</a> <a class="code" href="classs21_1_1ModelParser.html#a86630188dd3107ecf0a716e550818180">polygonParser_</a>;</div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;};</div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;}  <span class="comment">// namespace s21</span></div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160; </div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;<span class="preprocessor">#endif  </span><span class="comment">// S21_PARSER_H_</span></div>
+<div class="ttc" id="aclasss21_1_1ModelParser_html"><div class="ttname"><a href="classs21_1_1ModelParser.html">s21::ModelParser</a></div><div class="ttdef"><b>Definition:</b> s21_parser.h:52</div></div>
+<div class="ttc" id="aclasss21_1_1ModelParser_html_a5cacde644e73cf62e472b5783f4ed432"><div class="ttname"><a href="classs21_1_1ModelParser.html#a5cacde644e73cf62e472b5783f4ed432">s21::ModelParser::parseLine</a></div><div class="ttdeci">void parseLine(const std::string &amp;line) override</div><div class="ttdoc">Парсит одну строку данных.</div><div class="ttdef"><b>Definition:</b> s21_model_parser.cpp:36</div></div>
+<div class="ttc" id="aclasss21_1_1ModelParser_html_a86630188dd3107ecf0a716e550818180"><div class="ttname"><a href="classs21_1_1ModelParser.html#a86630188dd3107ecf0a716e550818180">s21::ModelParser::polygonParser_</a></div><div class="ttdeci">PolygonParser polygonParser_</div><div class="ttdef"><b>Definition:</b> s21_parser.h:60</div></div>
+<div class="ttc" id="aclasss21_1_1ModelParser_html_a9e8266dbf4dfa04635a815667fccd537"><div class="ttname"><a href="classs21_1_1ModelParser.html#a9e8266dbf4dfa04635a815667fccd537">s21::ModelParser::ModelParser</a></div><div class="ttdeci">ModelParser(VertexManager &amp;manager)</div><div class="ttdoc">Конструктор класса ModelParser.</div><div class="ttdef"><b>Definition:</b> s21_model_parser.cpp:23</div></div>
+<div class="ttc" id="aclasss21_1_1ModelParser_html_ad1e27f38e70dcfa7e406089e864672af"><div class="ttname"><a href="classs21_1_1ModelParser.html#ad1e27f38e70dcfa7e406089e864672af">s21::ModelParser::vertexParser_</a></div><div class="ttdeci">VertexParser vertexParser_</div><div class="ttdef"><b>Definition:</b> s21_parser.h:59</div></div>
+<div class="ttc" id="aclasss21_1_1Parser_html"><div class="ttname"><a href="classs21_1_1Parser.html">s21::Parser</a></div><div class="ttdef"><b>Definition:</b> s21_parser.h:23</div></div>
+<div class="ttc" id="aclasss21_1_1Parser_html_a17bf125d21059a2b8cba4844740057a5"><div class="ttname"><a href="classs21_1_1Parser.html#a17bf125d21059a2b8cba4844740057a5">s21::Parser::parseFile</a></div><div class="ttdeci">void parseFile(const std::string &amp;path)</div><div class="ttdoc">Парсит файл и обрабатывает каждую строку.</div><div class="ttdef"><b>Definition:</b> s21_parser.cpp:23</div></div>
+<div class="ttc" id="aclasss21_1_1Parser_html_a3725b2e33181d5071655e14197d1ea3f"><div class="ttname"><a href="classs21_1_1Parser.html#a3725b2e33181d5071655e14197d1ea3f">s21::Parser::~Parser</a></div><div class="ttdeci">virtual ~Parser()=default</div></div>
+<div class="ttc" id="aclasss21_1_1Parser_html_abca8e9aa0b5a113aa5aa75867b912098"><div class="ttname"><a href="classs21_1_1Parser.html#abca8e9aa0b5a113aa5aa75867b912098">s21::Parser::parseLine</a></div><div class="ttdeci">virtual void parseLine(const std::string &amp;line)=0</div></div>
+<div class="ttc" id="aclasss21_1_1PolygonParser_html"><div class="ttname"><a href="classs21_1_1PolygonParser.html">s21::PolygonParser</a></div><div class="ttdef"><b>Definition:</b> s21_parser.h:42</div></div>
+<div class="ttc" id="aclasss21_1_1PolygonParser_html_a257f135ea234ddb4fee8d68fdcab72b7"><div class="ttname"><a href="classs21_1_1PolygonParser.html#a257f135ea234ddb4fee8d68fdcab72b7">s21::PolygonParser::parseLine</a></div><div class="ttdeci">void parseLine(const std::string &amp;line) override</div><div class="ttdoc">Парсит строку, содержащую данные полигона.</div><div class="ttdef"><b>Definition:</b> s21_polygon_parser.cpp:39</div></div>
+<div class="ttc" id="aclasss21_1_1PolygonParser_html_ac90d2dd6ff6b0d4ed5ed95ff2de577a7"><div class="ttname"><a href="classs21_1_1PolygonParser.html#ac90d2dd6ff6b0d4ed5ed95ff2de577a7">s21::PolygonParser::manager_</a></div><div class="ttdeci">VertexManager &amp; manager_</div><div class="ttdef"><b>Definition:</b> s21_parser.h:49</div></div>
+<div class="ttc" id="aclasss21_1_1PolygonParser_html_acd250516cf54c2ba6b85c1b54eaa69c0"><div class="ttname"><a href="classs21_1_1PolygonParser.html#acd250516cf54c2ba6b85c1b54eaa69c0">s21::PolygonParser::PolygonParser</a></div><div class="ttdeci">PolygonParser(VertexManager &amp;manager)</div><div class="ttdoc">Конструктор класса PolygonParser.</div><div class="ttdef"><b>Definition:</b> s21_polygon_parser.cpp:24</div></div>
+<div class="ttc" id="aclasss21_1_1VertexManager_html"><div class="ttname"><a href="classs21_1_1VertexManager.html">s21::VertexManager</a></div><div class="ttdoc">Класс для управления вершинами, полигонами и ребрами 3D-модели.</div><div class="ttdef"><b>Definition:</b> s21_vertex_manager.h:29</div></div>
+<div class="ttc" id="aclasss21_1_1VertexParser_html"><div class="ttname"><a href="classs21_1_1VertexParser.html">s21::VertexParser</a></div><div class="ttdef"><b>Definition:</b> s21_parser.h:32</div></div>
+<div class="ttc" id="aclasss21_1_1VertexParser_html_a6022077e4399276c409fc6ad35a3c006"><div class="ttname"><a href="classs21_1_1VertexParser.html#a6022077e4399276c409fc6ad35a3c006">s21::VertexParser::manager_</a></div><div class="ttdeci">VertexManager &amp; manager_</div><div class="ttdef"><b>Definition:</b> s21_parser.h:39</div></div>
+<div class="ttc" id="aclasss21_1_1VertexParser_html_a6b5db41ec763777f65db7e57d989fea2"><div class="ttname"><a href="classs21_1_1VertexParser.html#a6b5db41ec763777f65db7e57d989fea2">s21::VertexParser::parseLine</a></div><div class="ttdeci">void parseLine(const std::string &amp;line) override</div><div class="ttdoc">Обрабатывает строку, содержащую данные о вершине, и добавляет её в менеджер вершин.</div><div class="ttdef"><b>Definition:</b> s21_vertex_parser.cpp:34</div></div>
+<div class="ttc" id="aclasss21_1_1VertexParser_html_adc41e22d63d51ca9df65782ee28b0880"><div class="ttname"><a href="classs21_1_1VertexParser.html#adc41e22d63d51ca9df65782ee28b0880">s21::VertexParser::VertexParser</a></div><div class="ttdeci">VertexParser(VertexManager &amp;manager)</div><div class="ttdoc">Конструктор класса VertexParser, связывающий парсер с менеджером вершин.</div><div class="ttdef"><b>Definition:</b> s21_vertex_parser.cpp:20</div></div>
+<div class="ttc" id="anamespaces21_html"><div class="ttname"><a href="namespaces21.html">s21</a></div><div class="ttdef"><b>Definition:</b> s21_affine.h:21</div></div>
+</div><!-- fragment --></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+</small></address>
+</body>
+</html>

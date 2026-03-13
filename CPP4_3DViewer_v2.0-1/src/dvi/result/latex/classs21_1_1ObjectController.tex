@@ -1,0 +1,283 @@
+\hypertarget{classs21_1_1ObjectController}{}\doxysection{Класс s21\+::Object\+Controller}
+\label{classs21_1_1ObjectController}\index{s21::ObjectController@{s21::ObjectController}}
+
+
+Класс-\/контроллер для управления 3D-\/моделью и её представлением.  
+
+
+
+
+{\ttfamily \#include $<$s21\+\_\+controller.\+h$>$}
+
+
+
+Граф связей класса s21\+::Object\+Controller\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=223pt]{classs21_1_1ObjectController__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1ObjectController_a4a7cf2301b9265419db3685a66bddfbc}{Object\+Controller}} ()
+\begin{DoxyCompactList}\small\item\em Конструктор класса \mbox{\hyperlink{classs21_1_1ObjectController}{Object\+Controller}}. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classs21_1_1ObjectController_a2092cd50e13d9d37686a96ff849b4236}{load\+Model}} (const std\+::string \&path)
+\begin{DoxyCompactList}\small\item\em Загружает 3D-\/модель из файла. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectController_acf1d2509610485c3f031f94b207f425d}{move\+Model}} (float x, float y, float z)
+\begin{DoxyCompactList}\small\item\em Перемещает модель в заданном направлении. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectController_ad003da30791c35fe35bdd5c688d05d3e}{rotate\+ModelX}} (float angle)
+\begin{DoxyCompactList}\small\item\em Поворачивает модель вокруг оси X. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectController_a6035c0d4723af5859f2d577d0b6e0419}{rotate\+ModelY}} (float angle)
+\begin{DoxyCompactList}\small\item\em Поворачивает модель вокруг оси Y. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectController_af85510f6b32b6ea43fa07e414a75cdc1}{rotate\+ModelZ}} (float angle)
+\begin{DoxyCompactList}\small\item\em Поворачивает модель вокруг оси Z. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectController_ab1791a729af8d5e918730ade5fbe0b1f}{change\+Scale}} (float scale)
+\begin{DoxyCompactList}\small\item\em Изменяет масштаб модели. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectController_a7d66592182989b96f73d815f5f7b59a1}{set\+Center}} ()
+\begin{DoxyCompactList}\small\item\em Устанавливает центр модели в начале координат. \end{DoxyCompactList}\item 
+const std\+::vector$<$ float $>$ \& \mbox{\hyperlink{classs21_1_1ObjectController_aab49c63d71dc6a8094fcdf97a3b2afe5}{get\+Vertexes}} ()
+\begin{DoxyCompactList}\small\item\em Получает координаты всех вершин модели. \end{DoxyCompactList}\item 
+std\+::vector$<$ unsigned int $>$ \mbox{\hyperlink{classs21_1_1ObjectController_a47a424b0148e04522e2ef2bfeaeb42fc}{get\+Polygons}} ()
+\begin{DoxyCompactList}\small\item\em Получает индексы вершин, формирующих полигоны модели. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classs21_1_1ObjectController_aef9f86e0ee85b7d842e26c735bd2eff6}{get\+Count\+Vertexes}} () const
+\begin{DoxyCompactList}\small\item\em Возвращает количество вершин модели. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classs21_1_1ObjectController_a2488d238fe5aa7ee0d3b57d336b27e78}{get\+Count\+Polygons}} () const
+\begin{DoxyCompactList}\small\item\em Возвращает количество полигонов модели. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classs21_1_1ObjectController_a70a242526a727dec50b8d057cd6f92b3}{get\+Count\+Edges}} () const
+\begin{DoxyCompactList}\small\item\em Возвращает количество рёбер модели. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectController_ae6a16493bff3cb261836a107e42fd579}{clear\+Model}} ()
+\begin{DoxyCompactList}\small\item\em Очищает загруженную модель. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}} \& \mbox{\hyperlink{classs21_1_1ObjectController_aeda4af25c584f046a34524ed45ba92c4}{model\+\_\+}}
+\item 
+View\+Presenter \& \mbox{\hyperlink{classs21_1_1ObjectController_a3c1637c03a736c7fccc19e3547b8ee50}{view\+\_\+}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс-\/контроллер для управления 3D-\/моделью и её представлением. 
+
+{\ttfamily \mbox{\hyperlink{classs21_1_1ObjectController}{Object\+Controller}}} предоставляет интерфейс для загрузки, изменения и получения информации о 3D-\/модели. Используется для взаимодействия между моделью и представлением. 
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1ObjectController_a4a7cf2301b9265419db3685a66bddfbc}\label{classs21_1_1ObjectController_a4a7cf2301b9265419db3685a66bddfbc}} 
+\index{s21::ObjectController@{s21::ObjectController}!ObjectController@{ObjectController}}
+\index{ObjectController@{ObjectController}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{ObjectController()}{ObjectController()}}
+{\footnotesize\ttfamily s21\+::\+Object\+Controller\+::\+Object\+Controller (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Конструктор класса \mbox{\hyperlink{classs21_1_1ObjectController}{Object\+Controller}}. 
+
+Инициализирует объект контроллера, получая ссылки на экземпляры модели (\mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}}) и представления (View\+Presenter) через их методы {\ttfamily get\+Instance()}. 
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1ObjectController_ab1791a729af8d5e918730ade5fbe0b1f}\label{classs21_1_1ObjectController_ab1791a729af8d5e918730ade5fbe0b1f}} 
+\index{s21::ObjectController@{s21::ObjectController}!changeScale@{changeScale}}
+\index{changeScale@{changeScale}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{changeScale()}{changeScale()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Controller\+::change\+Scale (\begin{DoxyParamCaption}\item[{float}]{scale }\end{DoxyParamCaption})}
+
+
+
+Изменяет масштаб модели. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em scale} & Коэффициент масштаба (больше 1 -\/ увеличение, меньше 1 -\/ уменьшение). \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1ObjectController_ae6a16493bff3cb261836a107e42fd579}\label{classs21_1_1ObjectController_ae6a16493bff3cb261836a107e42fd579}} 
+\index{s21::ObjectController@{s21::ObjectController}!clearModel@{clearModel}}
+\index{clearModel@{clearModel}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{clearModel()}{clearModel()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Controller\+::clear\+Model (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Очищает загруженную модель. 
+
+\mbox{\Hypertarget{classs21_1_1ObjectController_a70a242526a727dec50b8d057cd6f92b3}\label{classs21_1_1ObjectController_a70a242526a727dec50b8d057cd6f92b3}} 
+\index{s21::ObjectController@{s21::ObjectController}!getCountEdges@{getCountEdges}}
+\index{getCountEdges@{getCountEdges}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{getCountEdges()}{getCountEdges()}}
+{\footnotesize\ttfamily int s21\+::\+Object\+Controller\+::get\+Count\+Edges (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Возвращает количество рёбер модели. 
+
+\begin{DoxyReturn}{Возвращает}
+Количество рёбер. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectController_a2488d238fe5aa7ee0d3b57d336b27e78}\label{classs21_1_1ObjectController_a2488d238fe5aa7ee0d3b57d336b27e78}} 
+\index{s21::ObjectController@{s21::ObjectController}!getCountPolygons@{getCountPolygons}}
+\index{getCountPolygons@{getCountPolygons}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{getCountPolygons()}{getCountPolygons()}}
+{\footnotesize\ttfamily int s21\+::\+Object\+Controller\+::get\+Count\+Polygons (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Возвращает количество полигонов модели. 
+
+\begin{DoxyReturn}{Возвращает}
+Количество полигонов. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectController_aef9f86e0ee85b7d842e26c735bd2eff6}\label{classs21_1_1ObjectController_aef9f86e0ee85b7d842e26c735bd2eff6}} 
+\index{s21::ObjectController@{s21::ObjectController}!getCountVertexes@{getCountVertexes}}
+\index{getCountVertexes@{getCountVertexes}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{getCountVertexes()}{getCountVertexes()}}
+{\footnotesize\ttfamily int s21\+::\+Object\+Controller\+::get\+Count\+Vertexes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Возвращает количество вершин модели. 
+
+\begin{DoxyReturn}{Возвращает}
+Количество вершин. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectController_a47a424b0148e04522e2ef2bfeaeb42fc}\label{classs21_1_1ObjectController_a47a424b0148e04522e2ef2bfeaeb42fc}} 
+\index{s21::ObjectController@{s21::ObjectController}!getPolygons@{getPolygons}}
+\index{getPolygons@{getPolygons}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{getPolygons()}{getPolygons()}}
+{\footnotesize\ttfamily std\+::vector$<$ unsigned int $>$ s21\+::\+Object\+Controller\+::get\+Polygons (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Получает индексы вершин, формирующих полигоны модели. 
+
+\begin{DoxyReturn}{Возвращает}
+Вектор индексов вершин полигонов. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectController_aab49c63d71dc6a8094fcdf97a3b2afe5}\label{classs21_1_1ObjectController_aab49c63d71dc6a8094fcdf97a3b2afe5}} 
+\index{s21::ObjectController@{s21::ObjectController}!getVertexes@{getVertexes}}
+\index{getVertexes@{getVertexes}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{getVertexes()}{getVertexes()}}
+{\footnotesize\ttfamily const std\+::vector$<$ float $>$ \& s21\+::\+Object\+Controller\+::get\+Vertexes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Получает координаты всех вершин модели. 
+
+\begin{DoxyReturn}{Возвращает}
+Константная ссылка на вектор координат вершин. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectController_a2092cd50e13d9d37686a96ff849b4236}\label{classs21_1_1ObjectController_a2092cd50e13d9d37686a96ff849b4236}} 
+\index{s21::ObjectController@{s21::ObjectController}!loadModel@{loadModel}}
+\index{loadModel@{loadModel}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{loadModel()}{loadModel()}}
+{\footnotesize\ttfamily bool s21\+::\+Object\+Controller\+::load\+Model (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{path }\end{DoxyParamCaption})}
+
+
+
+Загружает 3D-\/модель из файла. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em path} & Путь к файлу модели. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если модель успешно загружена, иначе false. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectController_acf1d2509610485c3f031f94b207f425d}\label{classs21_1_1ObjectController_acf1d2509610485c3f031f94b207f425d}} 
+\index{s21::ObjectController@{s21::ObjectController}!moveModel@{moveModel}}
+\index{moveModel@{moveModel}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{moveModel()}{moveModel()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Controller\+::move\+Model (\begin{DoxyParamCaption}\item[{float}]{x,  }\item[{float}]{y,  }\item[{float}]{z }\end{DoxyParamCaption})}
+
+
+
+Перемещает модель в заданном направлении. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em x} & Смещение по оси X. \\
+\hline
+{\em y} & Смещение по оси Y. \\
+\hline
+{\em z} & Смещение по оси Z. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1ObjectController_ad003da30791c35fe35bdd5c688d05d3e}\label{classs21_1_1ObjectController_ad003da30791c35fe35bdd5c688d05d3e}} 
+\index{s21::ObjectController@{s21::ObjectController}!rotateModelX@{rotateModelX}}
+\index{rotateModelX@{rotateModelX}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{rotateModelX()}{rotateModelX()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Controller\+::rotate\+ModelX (\begin{DoxyParamCaption}\item[{float}]{angle }\end{DoxyParamCaption})}
+
+
+
+Поворачивает модель вокруг оси X. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em angle} & Угол поворота в градусах. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1ObjectController_a6035c0d4723af5859f2d577d0b6e0419}\label{classs21_1_1ObjectController_a6035c0d4723af5859f2d577d0b6e0419}} 
+\index{s21::ObjectController@{s21::ObjectController}!rotateModelY@{rotateModelY}}
+\index{rotateModelY@{rotateModelY}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{rotateModelY()}{rotateModelY()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Controller\+::rotate\+ModelY (\begin{DoxyParamCaption}\item[{float}]{angle }\end{DoxyParamCaption})}
+
+
+
+Поворачивает модель вокруг оси Y. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em angle} & Угол поворота в градусах. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1ObjectController_af85510f6b32b6ea43fa07e414a75cdc1}\label{classs21_1_1ObjectController_af85510f6b32b6ea43fa07e414a75cdc1}} 
+\index{s21::ObjectController@{s21::ObjectController}!rotateModelZ@{rotateModelZ}}
+\index{rotateModelZ@{rotateModelZ}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{rotateModelZ()}{rotateModelZ()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Controller\+::rotate\+ModelZ (\begin{DoxyParamCaption}\item[{float}]{angle }\end{DoxyParamCaption})}
+
+
+
+Поворачивает модель вокруг оси Z. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em angle} & Угол поворота в градусах. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1ObjectController_a7d66592182989b96f73d815f5f7b59a1}\label{classs21_1_1ObjectController_a7d66592182989b96f73d815f5f7b59a1}} 
+\index{s21::ObjectController@{s21::ObjectController}!setCenter@{setCenter}}
+\index{setCenter@{setCenter}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{setCenter()}{setCenter()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Controller\+::set\+Center (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Устанавливает центр модели в начале координат. 
+
+
+
+\doxysubsection{Данные класса}
+\mbox{\Hypertarget{classs21_1_1ObjectController_aeda4af25c584f046a34524ed45ba92c4}\label{classs21_1_1ObjectController_aeda4af25c584f046a34524ed45ba92c4}} 
+\index{s21::ObjectController@{s21::ObjectController}!model\_@{model\_}}
+\index{model\_@{model\_}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{model\_}{model\_}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}}\& s21\+::\+Object\+Controller\+::model\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classs21_1_1ObjectController_a3c1637c03a736c7fccc19e3547b8ee50}\label{classs21_1_1ObjectController_a3c1637c03a736c7fccc19e3547b8ee50}} 
+\index{s21::ObjectController@{s21::ObjectController}!view\_@{view\_}}
+\index{view\_@{view\_}!s21::ObjectController@{s21::ObjectController}}
+\doxysubsubsection{\texorpdfstring{view\_}{view\_}}
+{\footnotesize\ttfamily View\+Presenter\& s21\+::\+Object\+Controller\+::view\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+controller/\mbox{\hyperlink{s21__controller_8h}{s21\+\_\+controller.\+h}}\item 
+controller/\mbox{\hyperlink{s21__controller_8cpp}{s21\+\_\+controller.\+cpp}}\end{DoxyCompactItemize}

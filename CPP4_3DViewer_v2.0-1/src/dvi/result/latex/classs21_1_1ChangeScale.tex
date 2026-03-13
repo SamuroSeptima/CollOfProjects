@@ -1,0 +1,105 @@
+\hypertarget{classs21_1_1ChangeScale}{}\doxysection{Класс s21\+::Change\+Scale}
+\label{classs21_1_1ChangeScale}\index{s21::ChangeScale@{s21::ChangeScale}}
+
+
+Класс для масштабирования вершин.  
+
+
+
+
+{\ttfamily \#include $<$s21\+\_\+transformation.\+h$>$}
+
+
+
+Граф наследования\+:s21\+::Change\+Scale\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{classs21_1_1ChangeScale__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса s21\+::Change\+Scale\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{classs21_1_1ChangeScale__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1ChangeScale_a911f70d874cca97cb265482edfdfb7e8}{Change\+Scale}} (float coefficient)
+\begin{DoxyCompactList}\small\item\em Конструктор класса \mbox{\hyperlink{classs21_1_1ChangeScale}{Change\+Scale}}, задающий коэффициент масштабирования. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ChangeScale_a032abc2b5c25032f19dedfca5baccf5b}{apply}} (std\+::vector$<$ float $>$ \&vector\+Vertexes) override
+\begin{DoxyCompactList}\small\item\em Применяет изменение масштаба к координатам вершин. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+float \mbox{\hyperlink{classs21_1_1ChangeScale_a75152c2e5b082024c0a3d22f233a9e62}{coefficient\+\_\+}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для масштабирования вершин. 
+
+Масштабирует все вершины с заданным коэффициентом. 
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1ChangeScale_a911f70d874cca97cb265482edfdfb7e8}\label{classs21_1_1ChangeScale_a911f70d874cca97cb265482edfdfb7e8}} 
+\index{s21::ChangeScale@{s21::ChangeScale}!ChangeScale@{ChangeScale}}
+\index{ChangeScale@{ChangeScale}!s21::ChangeScale@{s21::ChangeScale}}
+\doxysubsubsection{\texorpdfstring{ChangeScale()}{ChangeScale()}}
+{\footnotesize\ttfamily s21\+::\+Change\+Scale\+::\+Change\+Scale (\begin{DoxyParamCaption}\item[{float}]{coefficient }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса \mbox{\hyperlink{classs21_1_1ChangeScale}{Change\+Scale}}, задающий коэффициент масштабирования. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em coefficient} & Коэффициент масштабирования, который будет применён к координатам вершин. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1ChangeScale_a032abc2b5c25032f19dedfca5baccf5b}\label{classs21_1_1ChangeScale_a032abc2b5c25032f19dedfca5baccf5b}} 
+\index{s21::ChangeScale@{s21::ChangeScale}!apply@{apply}}
+\index{apply@{apply}!s21::ChangeScale@{s21::ChangeScale}}
+\doxysubsubsection{\texorpdfstring{apply()}{apply()}}
+{\footnotesize\ttfamily void s21\+::\+Change\+Scale\+::apply (\begin{DoxyParamCaption}\item[{std\+::vector$<$ float $>$ \&}]{vector\+Vertexes }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Применяет изменение масштаба к координатам вершин. 
+
+Функция масштабирует координаты вершин, используя заданный коэффициент масштабирования. Если коэффициент равен 1 (DEFAULT\+\_\+\+SCALE\+\_\+\+FACTOR), изменений не производится. Если коэффициент равен 0, все координаты устанавливаются в 0.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em vector\+Vertexes} & Вектор, содержащий координаты вершин. Вершины предполагается хранить последовательно с фиксированным размером измерения (VERTEX\+\_\+\+DIMENSION). \\
+\hline
+\end{DoxyParams}
+
+
+Замещает \mbox{\hyperlink{classs21_1_1ITransformation_a0789d410d9583e3bddb177a2e80ff048}{s21\+::\+ITransformation}}.
+
+
+
+\doxysubsection{Данные класса}
+\mbox{\Hypertarget{classs21_1_1ChangeScale_a75152c2e5b082024c0a3d22f233a9e62}\label{classs21_1_1ChangeScale_a75152c2e5b082024c0a3d22f233a9e62}} 
+\index{s21::ChangeScale@{s21::ChangeScale}!coefficient\_@{coefficient\_}}
+\index{coefficient\_@{coefficient\_}!s21::ChangeScale@{s21::ChangeScale}}
+\doxysubsubsection{\texorpdfstring{coefficient\_}{coefficient\_}}
+{\footnotesize\ttfamily float s21\+::\+Change\+Scale\+::coefficient\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/affine/transform/\mbox{\hyperlink{s21__transformation_8h}{s21\+\_\+transformation.\+h}}\item 
+model/affine/transform/\mbox{\hyperlink{s21__transform__change__scale_8cpp}{s21\+\_\+transform\+\_\+change\+\_\+scale.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,125 @@
+\hypertarget{classs21_1_1Shift}{}\doxysection{Класс s21\+::Shift}
+\label{classs21_1_1Shift}\index{s21::Shift@{s21::Shift}}
+
+
+Класс для сдвига вершин.  
+
+
+
+
+{\ttfamily \#include $<$s21\+\_\+transformation.\+h$>$}
+
+
+
+Граф наследования\+:s21\+::Shift\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{classs21_1_1Shift__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса s21\+::Shift\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{classs21_1_1Shift__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1Shift_a4e99affe9061f02831f914fbf92c5498}{Shift}} (float shiftX, float shiftY, float shiftZ)
+\begin{DoxyCompactList}\small\item\em Конструктор класса \mbox{\hyperlink{classs21_1_1Shift}{Shift}}, инициализирующий значения сдвига вдоль осей X, Y и Z. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1Shift_aac05b169f5b62add8d475170ef0add2d}{apply}} (std\+::vector$<$ float $>$ \&vector\+Vertexes) override
+\begin{DoxyCompactList}\small\item\em Применяет сдвиг координат вершин на заданные значения вдоль осей X, Y и Z. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+float \mbox{\hyperlink{classs21_1_1Shift_a4bad2292e42f7db3296fa528ffee56c3}{shift\+X\+\_\+}}
+\item 
+float \mbox{\hyperlink{classs21_1_1Shift_aae417e364e10bf42be1f254e915669f9}{shift\+Y\+\_\+}}
+\item 
+float \mbox{\hyperlink{classs21_1_1Shift_aa6bda6ee2ff18f4d815cd9f395fb5712}{shift\+Z\+\_\+}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для сдвига вершин. 
+
+Выполняет сдвиг вершин на заданное расстояние вдоль осей X, Y и Z. 
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1Shift_a4e99affe9061f02831f914fbf92c5498}\label{classs21_1_1Shift_a4e99affe9061f02831f914fbf92c5498}} 
+\index{s21::Shift@{s21::Shift}!Shift@{Shift}}
+\index{Shift@{Shift}!s21::Shift@{s21::Shift}}
+\doxysubsubsection{\texorpdfstring{Shift()}{Shift()}}
+{\footnotesize\ttfamily s21\+::\+Shift\+::\+Shift (\begin{DoxyParamCaption}\item[{float}]{shiftX,  }\item[{float}]{shiftY,  }\item[{float}]{shiftZ }\end{DoxyParamCaption})}
+
+
+
+Конструктор класса \mbox{\hyperlink{classs21_1_1Shift}{Shift}}, инициализирующий значения сдвига вдоль осей X, Y и Z. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em shiftX} & Значение сдвига вдоль оси X. \\
+\hline
+{\em shiftY} & Значение сдвига вдоль оси Y. \\
+\hline
+{\em shiftZ} & Значение сдвига вдоль оси Z. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1Shift_aac05b169f5b62add8d475170ef0add2d}\label{classs21_1_1Shift_aac05b169f5b62add8d475170ef0add2d}} 
+\index{s21::Shift@{s21::Shift}!apply@{apply}}
+\index{apply@{apply}!s21::Shift@{s21::Shift}}
+\doxysubsubsection{\texorpdfstring{apply()}{apply()}}
+{\footnotesize\ttfamily void s21\+::\+Shift\+::apply (\begin{DoxyParamCaption}\item[{std\+::vector$<$ float $>$ \&}]{vector\+Vertexes }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Применяет сдвиг координат вершин на заданные значения вдоль осей X, Y и Z. 
+
+Функция добавляет значения сдвига к координатам всех вершин в переданном векторе.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em vector\+Vertexes} & Вектор, содержащий координаты вершин. Вершины предполагается хранить последовательно с фиксированным размером измерения (VERTEX\+\_\+\+DIMENSION). \\
+\hline
+\end{DoxyParams}
+
+
+Замещает \mbox{\hyperlink{classs21_1_1ITransformation_a0789d410d9583e3bddb177a2e80ff048}{s21\+::\+ITransformation}}.
+
+
+
+\doxysubsection{Данные класса}
+\mbox{\Hypertarget{classs21_1_1Shift_a4bad2292e42f7db3296fa528ffee56c3}\label{classs21_1_1Shift_a4bad2292e42f7db3296fa528ffee56c3}} 
+\index{s21::Shift@{s21::Shift}!shiftX\_@{shiftX\_}}
+\index{shiftX\_@{shiftX\_}!s21::Shift@{s21::Shift}}
+\doxysubsubsection{\texorpdfstring{shiftX\_}{shiftX\_}}
+{\footnotesize\ttfamily float s21\+::\+Shift\+::shift\+X\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classs21_1_1Shift_aae417e364e10bf42be1f254e915669f9}\label{classs21_1_1Shift_aae417e364e10bf42be1f254e915669f9}} 
+\index{s21::Shift@{s21::Shift}!shiftY\_@{shiftY\_}}
+\index{shiftY\_@{shiftY\_}!s21::Shift@{s21::Shift}}
+\doxysubsubsection{\texorpdfstring{shiftY\_}{shiftY\_}}
+{\footnotesize\ttfamily float s21\+::\+Shift\+::shift\+Y\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classs21_1_1Shift_aa6bda6ee2ff18f4d815cd9f395fb5712}\label{classs21_1_1Shift_aa6bda6ee2ff18f4d815cd9f395fb5712}} 
+\index{s21::Shift@{s21::Shift}!shiftZ\_@{shiftZ\_}}
+\index{shiftZ\_@{shiftZ\_}!s21::Shift@{s21::Shift}}
+\doxysubsubsection{\texorpdfstring{shiftZ\_}{shiftZ\_}}
+{\footnotesize\ttfamily float s21\+::\+Shift\+::shift\+Z\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/affine/transform/\mbox{\hyperlink{s21__transformation_8h}{s21\+\_\+transformation.\+h}}\item 
+model/affine/transform/\mbox{\hyperlink{s21__transform__shift_8cpp}{s21\+\_\+transform\+\_\+shift.\+cpp}}\end{DoxyCompactItemize}

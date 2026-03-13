@@ -1,0 +1,140 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.9.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>3D_Viewer created by Abalonem, Casandra and Samurose: Файл model/vertex/s21_vertex_manager.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectlogo"><img alt="Logo" src="doxy_logo.png"/></td>
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">3D_Viewer created by Abalonem, Casandra and Samurose
+   &#160;<span id="projectnumber">2.0</span>
+   </div>
+   <div id="projectbrief">Программа для визуализации каркасной модели в трехмерном пространстве.</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.1 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Поиск','.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="dir_3f14f6767c31cb4a1d22c13c18cc6fc3.html">model</a></li><li class="navelem"><a class="el" href="dir_72f195afa12548e4b2eaed9feb735a24.html">vertex</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">Классы</a> &#124;
+<a href="#namespaces">Пространства имен</a>  </div>
+  <div class="headertitle">
+<div class="title">Файл s21_vertex_manager.h</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p>Реализация класса VertexManager.  
+<a href="#details">Подробнее...</a></p>
+<div class="textblock"><code>#include &lt;set&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
+<code>#include &lt;vector&gt;</code><br />
+<code>#include &quot;<a class="el" href="s21__constants_8h_source.html">../constants/s21_constants.h</a>&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+Граф включаемых заголовочных файлов для s21_vertex_manager.h:</div>
+<div class="dyncontent">
+<div class="center"><img src="s21__vertex__manager_8h__incl.png" border="0" usemap="#amodel_2vertex_2s21__vertex__manager_8h" alt=""/></div>
+<map name="amodel_2vertex_2s21__vertex__manager_8h" id="amodel_2vertex_2s21__vertex__manager_8h">
+<area shape="rect" title="Реализация класса VertexManager." alt="" coords="73,5,258,47"/>
+<area shape="rect" title=" " alt="" coords="5,95,48,121"/>
+<area shape="rect" title=" " alt="" coords="73,95,159,121"/>
+<area shape="rect" title=" " alt="" coords="183,95,246,121"/>
+<area shape="rect" href="s21__constants_8h.html" title="Заголовочный файл, содержащий константы, используемые в проекте." alt="" coords="270,95,477,121"/>
+</map>
+</div>
+</div><div class="textblock"><div class="dynheader">
+Граф файлов, в которые включается этот файл:</div>
+<div class="dyncontent">
+<div class="center"><img src="s21__vertex__manager_8h__dep__incl.png" border="0" usemap="#amodel_2vertex_2s21__vertex__manager_8hdep" alt=""/></div>
+<map name="amodel_2vertex_2s21__vertex__manager_8hdep" id="amodel_2vertex_2s21__vertex__manager_8hdep">
+<area shape="rect" title="Реализация класса VertexManager." alt="" coords="425,5,610,47"/>
+<area shape="rect" href="s21__object__model_8h.html" title="Класс для работы с 3D&#45;моделью, которая управляет вершинами и полигонами." alt="" coords="111,184,292,225"/>
+<area shape="rect" href="s21__parser_8h.html" title="Парсер для обработки данных 3D&#45;моделей, включая вершины и полигоны." alt="" coords="420,102,615,129"/>
+<area shape="rect" href="s21__vertex__manager_8cpp.html" title=" " alt="" coords="639,95,825,136"/>
+<area shape="rect" href="s21__object__model_8cpp.html" title="Класс для работы с 3D&#45;моделью, которая управляет вершинами и полигонами." alt="" coords="5,273,187,315"/>
+<area shape="rect" href="s21__controller_8h.html" title="Заголовочный файл контроллера объекта." alt="" coords="211,281,402,307"/>
+<area shape="rect" href="s21__controller_8cpp.html" title="Реализация методов класса ObjectController." alt="" coords="203,363,410,389"/>
+<area shape="rect" href="s21__model__parser_8cpp.html" title="Реализация парсера модели, который обрабатывает строки с вершинами и полигонами." alt="" coords="317,184,499,225"/>
+<area shape="rect" href="s21__parser_8cpp.html" title="Реализация парсера, который считывает данные из файла и обрабатывает их." alt="" coords="523,191,733,218"/>
+<area shape="rect" href="s21__polygon__parser_8cpp.html" title="Реализация парсера для полигонов, который обрабатывает строки с полигонами." alt="" coords="757,184,952,225"/>
+<area shape="rect" href="s21__vertex__parser_8cpp.html" title="Реализация парсера для вершин, который обрабатывает строки с данными о вершинах." alt="" coords="976,184,1160,225"/>
+</map>
+</div>
+</div>
+<p><a href="s21__vertex__manager_8h_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1VertexManager.html">s21::VertexManager</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Класс для управления вершинами, полигонами и ребрами 3D-модели.  <a href="classs21_1_1VertexManager.html#details">Подробнее...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="namespaces"></a>
+Пространства имен</h2></td></tr>
+<tr class="memitem:namespaces21"><td class="memItemLeft" align="right" valign="top"> &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaces21.html">s21</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Реализация класса VertexManager. </p>
+<p>Менеджер для управления вершинами и полигонами 3D-модели.</p>
+<p>Класс VertexManager управляет добавлением вершин, полигонов и рёбер в модель. Он отслеживает количество вершин, полигонов и рёбер и предоставляет методы для получения этих данных и работы с ними.</p>
+<p>Этот файл содержит определение класса <code>VertexManager</code>, который предназначен для хранения и управления вершинами, полигонами и ребрами 3D-модели. Класс предоставляет методы для добавления вершин и полигонов, а также получения информации о модели. </p>
+</div></div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+</small></address>
+</body>
+</html>

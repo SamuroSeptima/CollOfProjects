@@ -1,0 +1,104 @@
+\hypertarget{classs21_1_1PolygonParser}{}\doxysection{Класс s21\+::Polygon\+Parser}
+\label{classs21_1_1PolygonParser}\index{s21::PolygonParser@{s21::PolygonParser}}
+
+
+{\ttfamily \#include $<$s21\+\_\+parser.\+h$>$}
+
+
+
+Граф наследования\+:s21\+::Polygon\+Parser\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=189pt]{classs21_1_1PolygonParser__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса s21\+::Polygon\+Parser\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=282pt]{classs21_1_1PolygonParser__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1PolygonParser_acd250516cf54c2ba6b85c1b54eaa69c0}{Polygon\+Parser}} (\mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}} \&manager)
+\begin{DoxyCompactList}\small\item\em Конструктор класса \mbox{\hyperlink{classs21_1_1PolygonParser}{Polygon\+Parser}}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1PolygonParser_a257f135ea234ddb4fee8d68fdcab72b7}{parse\+Line}} (const std\+::string \&line) override
+\begin{DoxyCompactList}\small\item\em Парсит строку, содержащую данные полигона. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}} \& \mbox{\hyperlink{classs21_1_1PolygonParser_ac90d2dd6ff6b0d4ed5ed95ff2de577a7}{manager\+\_\+}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1PolygonParser_acd250516cf54c2ba6b85c1b54eaa69c0}\label{classs21_1_1PolygonParser_acd250516cf54c2ba6b85c1b54eaa69c0}} 
+\index{s21::PolygonParser@{s21::PolygonParser}!PolygonParser@{PolygonParser}}
+\index{PolygonParser@{PolygonParser}!s21::PolygonParser@{s21::PolygonParser}}
+\doxysubsubsection{\texorpdfstring{PolygonParser()}{PolygonParser()}}
+{\footnotesize\ttfamily s21\+::\+Polygon\+Parser\+::\+Polygon\+Parser (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}} \&}]{manager }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса \mbox{\hyperlink{classs21_1_1PolygonParser}{Polygon\+Parser}}. 
+
+Инициализирует объект \mbox{\hyperlink{classs21_1_1PolygonParser}{Polygon\+Parser}}, который будет работать с данным менеджером вершин.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em manager} & Менеджер вершин, используемый для добавления полигонов. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1PolygonParser_a257f135ea234ddb4fee8d68fdcab72b7}\label{classs21_1_1PolygonParser_a257f135ea234ddb4fee8d68fdcab72b7}} 
+\index{s21::PolygonParser@{s21::PolygonParser}!parseLine@{parseLine}}
+\index{parseLine@{parseLine}!s21::PolygonParser@{s21::PolygonParser}}
+\doxysubsubsection{\texorpdfstring{parseLine()}{parseLine()}}
+{\footnotesize\ttfamily void s21\+::\+Polygon\+Parser\+::parse\+Line (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{line }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Парсит строку, содержащую данные полигона. 
+
+Этот метод разбивает строку на части и извлекает индексы вершин, которые составляют полигон. Если строка имеет неправильный формат, выбрасывается исключение. Извлеченные индексы добавляются в соответствующий менеджер полигонов.
+
+Формат строки\+: первые значения представляют индексы вершин полигона. Пример строки\+: \char`\"{}f 1/2/3 4/5/6 7/8/9\char`\"{}, где индексы разделены слэшами.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em line} & Строка данных полигона, которую необходимо распарсить. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em std\+::runtime\+\_\+error} & Если строка имеет неправильный формат. \\
+\hline
+\end{DoxyExceptions}
+
+
+Замещает \mbox{\hyperlink{classs21_1_1Parser_abca8e9aa0b5a113aa5aa75867b912098}{s21\+::\+Parser}}.
+
+
+
+\doxysubsection{Данные класса}
+\mbox{\Hypertarget{classs21_1_1PolygonParser_ac90d2dd6ff6b0d4ed5ed95ff2de577a7}\label{classs21_1_1PolygonParser_ac90d2dd6ff6b0d4ed5ed95ff2de577a7}} 
+\index{s21::PolygonParser@{s21::PolygonParser}!manager\_@{manager\_}}
+\index{manager\_@{manager\_}!s21::PolygonParser@{s21::PolygonParser}}
+\doxysubsubsection{\texorpdfstring{manager\_}{manager\_}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}}\& s21\+::\+Polygon\+Parser\+::manager\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/parser/\mbox{\hyperlink{s21__parser_8h}{s21\+\_\+parser.\+h}}\item 
+model/parser/\mbox{\hyperlink{s21__polygon__parser_8cpp}{s21\+\_\+polygon\+\_\+parser.\+cpp}}\end{DoxyCompactItemize}

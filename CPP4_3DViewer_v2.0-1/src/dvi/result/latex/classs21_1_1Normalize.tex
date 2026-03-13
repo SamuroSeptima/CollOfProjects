@@ -1,0 +1,105 @@
+\hypertarget{classs21_1_1Normalize}{}\doxysection{Класс s21\+::Normalize}
+\label{classs21_1_1Normalize}\index{s21::Normalize@{s21::Normalize}}
+
+
+Класс для нормализации вершин.  
+
+
+
+
+{\ttfamily \#include $<$s21\+\_\+transformation.\+h$>$}
+
+
+
+Граф наследования\+:s21\+::Normalize\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{classs21_1_1Normalize__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Граф связей класса s21\+::Normalize\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=196pt]{classs21_1_1Normalize__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1Normalize_a525823ebe92a6a2e263287375ddb80ea}{Normalize}} (float scale\+Factor)
+\begin{DoxyCompactList}\small\item\em Конструктор класса \mbox{\hyperlink{classs21_1_1Normalize}{Normalize}}, задающий коэффициент нормализации. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1Normalize_a237f32de1597ae76d6f0196967d6e7f2}{apply}} (std\+::vector$<$ float $>$ \&vector\+Vertexes) override
+\begin{DoxyCompactList}\small\item\em Применяет нормализацию к координатам вершин. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+float \mbox{\hyperlink{classs21_1_1Normalize_a48730d49d618aaa15eb8c551556d80fb}{scale\+Factor\+\_\+}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для нормализации вершин. 
+
+Нормализация масштабирует все вершины так, чтобы их максимальная координата была равна заданному значению коэффициента масштабирования. 
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1Normalize_a525823ebe92a6a2e263287375ddb80ea}\label{classs21_1_1Normalize_a525823ebe92a6a2e263287375ddb80ea}} 
+\index{s21::Normalize@{s21::Normalize}!Normalize@{Normalize}}
+\index{Normalize@{Normalize}!s21::Normalize@{s21::Normalize}}
+\doxysubsubsection{\texorpdfstring{Normalize()}{Normalize()}}
+{\footnotesize\ttfamily s21\+::\+Normalize\+::\+Normalize (\begin{DoxyParamCaption}\item[{float}]{scale\+Factor }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+Конструктор класса \mbox{\hyperlink{classs21_1_1Normalize}{Normalize}}, задающий коэффициент нормализации. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em scale\+Factor} & Коэффициент нормализации, определяющий размер координат после обработки. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1Normalize_a237f32de1597ae76d6f0196967d6e7f2}\label{classs21_1_1Normalize_a237f32de1597ae76d6f0196967d6e7f2}} 
+\index{s21::Normalize@{s21::Normalize}!apply@{apply}}
+\index{apply@{apply}!s21::Normalize@{s21::Normalize}}
+\doxysubsubsection{\texorpdfstring{apply()}{apply()}}
+{\footnotesize\ttfamily void s21\+::\+Normalize\+::apply (\begin{DoxyParamCaption}\item[{std\+::vector$<$ float $>$ \&}]{vector\+Vertexes }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Применяет нормализацию к координатам вершин. 
+
+Функция вычисляет максимальное значение координат по модулю и нормализует их так, чтобы оно стало равным заданному коэффициенту нормализации (scale\+Factor). Если вектор пустой или максимальное значение координат слишком мало (меньше EPSILON), нормализация не выполняется.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em vector\+Vertexes} & Вектор, содержащий координаты вершин. Вершины предполагается хранить последовательно с фиксированным размером измерения (VERTEX\+\_\+\+DIMENSION). \\
+\hline
+\end{DoxyParams}
+
+
+Замещает \mbox{\hyperlink{classs21_1_1ITransformation_a0789d410d9583e3bddb177a2e80ff048}{s21\+::\+ITransformation}}.
+
+
+
+\doxysubsection{Данные класса}
+\mbox{\Hypertarget{classs21_1_1Normalize_a48730d49d618aaa15eb8c551556d80fb}\label{classs21_1_1Normalize_a48730d49d618aaa15eb8c551556d80fb}} 
+\index{s21::Normalize@{s21::Normalize}!scaleFactor\_@{scaleFactor\_}}
+\index{scaleFactor\_@{scaleFactor\_}!s21::Normalize@{s21::Normalize}}
+\doxysubsubsection{\texorpdfstring{scaleFactor\_}{scaleFactor\_}}
+{\footnotesize\ttfamily float s21\+::\+Normalize\+::scale\+Factor\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/affine/transform/\mbox{\hyperlink{s21__transformation_8h}{s21\+\_\+transformation.\+h}}\item 
+model/affine/transform/\mbox{\hyperlink{s21__transform__normalize_8cpp}{s21\+\_\+transform\+\_\+normalize.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,50 @@
+stages:
+  - build
+  - style
+  - test
+  - deploy
+
+build-stage:
+  stage: build
+  tags:
+    - build
+  script:
+    - cd ./src/cat
+    - make s21_cat
+    - cd ../grep
+    - make s21_grep
+  artifacts:
+    paths:
+      - ./src/cat/s21_cat
+      - ./src/grep/s21_grep
+    expire_in: 30 days
+
+style-stage:
+  stage: style
+  tags:
+    - style
+  script:
+    - cd ./src/
+    - clang-format --Werror -n ./cat/*.c ./cat/*.h ./grep/*.c ./grep/*.h
+
+test-stage:
+  stage: test
+  needs: ["build-stage", "style-stage"]
+  tags:
+    - test
+  script:
+    - cd ./src/scripts
+    - chmod +x integration_tests.sh
+    - ./integration_tests.sh
+
+deploy-stage:
+  stage: deploy
+  needs: ["build-stage", "style-stage", "test-stage"]
+  tags:
+    - deploy
+  script:
+    - chmod +x src/scripts/deploy.sh
+    - chmod 777 src/cat
+    - chmod 777 src/grep
+    - ./src/scripts/deploy.sh
+  when: manual

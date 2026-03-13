@@ -1,0 +1,397 @@
+\hypertarget{classs21_1_1ObjectModel}{}\doxysection{Класс s21\+::Object\+Model}
+\label{classs21_1_1ObjectModel}\index{s21::ObjectModel@{s21::ObjectModel}}
+
+
+Класс для работы с 3D-\/моделью.  
+
+
+
+
+{\ttfamily \#include $<$s21\+\_\+object\+\_\+model.\+h$>$}
+
+
+
+Граф связей класса s21\+::Object\+Model\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=220pt]{classs21_1_1ObjectModel__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1ObjectModel_ac14bf12300ae88d0aefa91e066602603}{Object\+Model}} (\mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}} const \&)=delete
+\item 
+void \mbox{\hyperlink{classs21_1_1ObjectModel_a1829ac2105127d4885b26f1fc8e99b67}{operator=}} (\mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}} const \&)=delete
+\item 
+void \mbox{\hyperlink{classs21_1_1ObjectModel_a570b90c204f7d5857d217e06ccc533b8}{clear}} ()
+\begin{DoxyCompactList}\small\item\em Очищает текущую модель, удаляя все вершины и полигоны. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectModel_aeee344e125ed26724239994c14270262}{add\+Vertex}} (float x, float y, float z)
+\begin{DoxyCompactList}\small\item\em Добавляет вершину в модель. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectModel_ae9a262776d25812fc41cb1c9fdf21e1d}{add\+Polygon}} (std\+::vector$<$ unsigned int $>$ \&polygon)
+\begin{DoxyCompactList}\small\item\em Добавляет многоугольник в модель. \end{DoxyCompactList}\item 
+std\+::vector$<$ float $>$ \& \mbox{\hyperlink{classs21_1_1ObjectModel_ae37b597d5a172c07ef3aaf2227314008}{get\+Vertexes}} () const
+\begin{DoxyCompactList}\small\item\em Получает список всех вершин модели. \end{DoxyCompactList}\item 
+std\+::vector$<$ unsigned int $>$ \& \mbox{\hyperlink{classs21_1_1ObjectModel_a2f9840abc4f8075d67f04d4d6195d2c2}{get\+Polygons}} ()
+\begin{DoxyCompactList}\small\item\em Получает список всех полигонов модели. \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classs21_1_1ObjectModel_abf4bd4ebf75e3e55fde6a745830bd58f}{load\+Model}} (const std\+::string \&path)
+\begin{DoxyCompactList}\small\item\em Загружает модель из файла по указанному пути. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classs21_1_1ObjectModel_a2ffd97d4e3b1f85c633b779061b09a65}{get\+Count\+Vertexes}} () const
+\begin{DoxyCompactList}\small\item\em Получает количество вершин модели. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classs21_1_1ObjectModel_abc298ed94d28c4bbd6b347a1da1cb66c}{get\+Count\+Polygons}} () const
+\begin{DoxyCompactList}\small\item\em Получает количество полигонов модели. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classs21_1_1ObjectModel_a60f180fcee26250874615c68c8bb1ec8}{get\+Count\+Edges}} () const
+\begin{DoxyCompactList}\small\item\em Получает количество рёбер модели. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectModel_ac440cb4b44b8985d76152c47f432d6b2}{centralize}} () const
+\begin{DoxyCompactList}\small\item\em Центрирует модель в исходной системе координат. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectModel_ae68533bc55528a3455317dd3e0102880}{normalize}} (float scale\+Factor) const
+\begin{DoxyCompactList}\small\item\em Нормализует модель с использованием заданного масштабирующего фактора. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectModel_aef78a048b58812a6cde97a3140441812}{shift}} (float shiftX, float shiftY, float shiftZ) const
+\begin{DoxyCompactList}\small\item\em Выполняет сдвиг модели по осям X, Y и Z. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectModel_a9a2985f17c717f2c1d7c480800757096}{scale}} (float coefficient) const
+\begin{DoxyCompactList}\small\item\em Масштабирует модель с использованием заданного коэффициента. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectModel_a88558285195e602ee653141e4d6010db}{rotateZ}} (float angle) const
+\begin{DoxyCompactList}\small\item\em Выполняет поворот модели вокруг оси Z. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectModel_ad327f10e18e175dae73754968319541c}{rotateY}} (float angle) const
+\begin{DoxyCompactList}\small\item\em Выполняет поворот модели вокруг оси Y. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1ObjectModel_a00e9054fca291a1f2935f260a160150a}{rotateX}} (float angle) const
+\begin{DoxyCompactList}\small\item\em Выполняет поворот модели вокруг оси X. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Открытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}} \& \mbox{\hyperlink{classs21_1_1ObjectModel_a64679cf2fcd28a7cc75e22f6139a1cca}{get\+Instance}} ()
+\begin{DoxyCompactList}\small\item\em Получает единственный экземпляр объекта \mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}}. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1ObjectModel_a6e362b77e0a31fff7a2336596d3ad59e}{Object\+Model}} ()
+\begin{DoxyCompactList}\small\item\em Конструктор класса \mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}}, инициализирующий менеджер вершин. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}} \mbox{\hyperlink{classs21_1_1ObjectModel_a86a4070a7cab5d08bf90b0f80dea5da3}{vertex\+Manager\+\_\+}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для работы с 3D-\/моделью. 
+
+Класс управляет вершинами и полигонами модели, предоставляя методы для их добавления, загрузки, а также применения трансформаций (повороты, масштабирование и сдвиг). Реализует паттерн Singleton, чтобы обеспечить единственный экземпляр объекта в течение всего времени работы программы. 
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_ac14bf12300ae88d0aefa91e066602603}\label{classs21_1_1ObjectModel_ac14bf12300ae88d0aefa91e066602603}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!ObjectModel@{ObjectModel}}
+\index{ObjectModel@{ObjectModel}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{ObjectModel()}{ObjectModel()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily s21\+::\+Object\+Model\+::\+Object\+Model (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}} const \&}]{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+\mbox{\Hypertarget{classs21_1_1ObjectModel_a6e362b77e0a31fff7a2336596d3ad59e}\label{classs21_1_1ObjectModel_a6e362b77e0a31fff7a2336596d3ad59e}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!ObjectModel@{ObjectModel}}
+\index{ObjectModel@{ObjectModel}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{ObjectModel()}{ObjectModel()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily s21\+::\+Object\+Model\+::\+Object\+Model (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Конструктор класса \mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}}, инициализирующий менеджер вершин. 
+
+Этот конструктор создает объект модели, инициализируя внутренний менеджер вершин. 
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_ae9a262776d25812fc41cb1c9fdf21e1d}\label{classs21_1_1ObjectModel_ae9a262776d25812fc41cb1c9fdf21e1d}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!addPolygon@{addPolygon}}
+\index{addPolygon@{addPolygon}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{addPolygon()}{addPolygon()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Model\+::add\+Polygon (\begin{DoxyParamCaption}\item[{std\+::vector$<$ unsigned int $>$ \&}]{polygon }\end{DoxyParamCaption})}
+
+
+
+Добавляет многоугольник в модель. 
+
+Метод передает список индексов вершин полигона в менеджер вершин для добавления.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em polygon} & Вектор индексов вершин, составляющих полигон. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_aeee344e125ed26724239994c14270262}\label{classs21_1_1ObjectModel_aeee344e125ed26724239994c14270262}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!addVertex@{addVertex}}
+\index{addVertex@{addVertex}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{addVertex()}{addVertex()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Model\+::add\+Vertex (\begin{DoxyParamCaption}\item[{float}]{x,  }\item[{float}]{y,  }\item[{float}]{z }\end{DoxyParamCaption})}
+
+
+
+Добавляет вершину в модель. 
+
+Метод передает координаты вершины в менеджер вершин для их добавления.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em x} & Координата X вершины. \\
+\hline
+{\em y} & Координата Y вершины. \\
+\hline
+{\em z} & Координата Z вершины. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_ac440cb4b44b8985d76152c47f432d6b2}\label{classs21_1_1ObjectModel_ac440cb4b44b8985d76152c47f432d6b2}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!centralize@{centralize}}
+\index{centralize@{centralize}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{centralize()}{centralize()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Model\+::centralize (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Центрирует модель в исходной системе координат. 
+
+Метод применяет преобразование для центрирования модели, т.\+е. перемещает её в центр координатной системы. Для выполнения центрирования используется класс \mbox{\hyperlink{classs21_1_1Centralize}{Centralize}}. \mbox{\Hypertarget{classs21_1_1ObjectModel_a570b90c204f7d5857d217e06ccc533b8}\label{classs21_1_1ObjectModel_a570b90c204f7d5857d217e06ccc533b8}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!clear@{clear}}
+\index{clear@{clear}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{clear()}{clear()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Model\+::clear (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Очищает текущую модель, удаляя все вершины и полигоны. 
+
+Функция сбрасывает данные модели, восстанавливая объект в исходное состояние. \mbox{\Hypertarget{classs21_1_1ObjectModel_a60f180fcee26250874615c68c8bb1ec8}\label{classs21_1_1ObjectModel_a60f180fcee26250874615c68c8bb1ec8}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!getCountEdges@{getCountEdges}}
+\index{getCountEdges@{getCountEdges}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{getCountEdges()}{getCountEdges()}}
+{\footnotesize\ttfamily int s21\+::\+Object\+Model\+::get\+Count\+Edges (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Получает количество рёбер модели. 
+
+Функция возвращает количество рёбер, сохранённых в модели.
+
+\begin{DoxyReturn}{Возвращает}
+Количество рёбер в модели. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_abc298ed94d28c4bbd6b347a1da1cb66c}\label{classs21_1_1ObjectModel_abc298ed94d28c4bbd6b347a1da1cb66c}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!getCountPolygons@{getCountPolygons}}
+\index{getCountPolygons@{getCountPolygons}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{getCountPolygons()}{getCountPolygons()}}
+{\footnotesize\ttfamily int s21\+::\+Object\+Model\+::get\+Count\+Polygons (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Получает количество полигонов модели. 
+
+Функция возвращает количество полигонов, сохранённых в модели.
+
+\begin{DoxyReturn}{Возвращает}
+Количество полигонов в модели. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_a2ffd97d4e3b1f85c633b779061b09a65}\label{classs21_1_1ObjectModel_a2ffd97d4e3b1f85c633b779061b09a65}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!getCountVertexes@{getCountVertexes}}
+\index{getCountVertexes@{getCountVertexes}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{getCountVertexes()}{getCountVertexes()}}
+{\footnotesize\ttfamily int s21\+::\+Object\+Model\+::get\+Count\+Vertexes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Получает количество вершин модели. 
+
+Функция возвращает количество вершин, сохранённых в модели.
+
+\begin{DoxyReturn}{Возвращает}
+Количество вершин в модели. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_a64679cf2fcd28a7cc75e22f6139a1cca}\label{classs21_1_1ObjectModel_a64679cf2fcd28a7cc75e22f6139a1cca}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!getInstance@{getInstance}}
+\index{getInstance@{getInstance}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{getInstance()}{getInstance()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}} \& s21\+::\+Object\+Model\+::get\+Instance (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Получает единственный экземпляр объекта \mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}}. 
+
+Метод реализует паттерн Singleton, возвращая единственный экземпляр объекта \mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}}. Этот экземпляр будет существовать на протяжении всей работы программы.
+
+\begin{DoxyReturn}{Возвращает}
+Экземпляр объекта \mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}}. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_a2f9840abc4f8075d67f04d4d6195d2c2}\label{classs21_1_1ObjectModel_a2f9840abc4f8075d67f04d4d6195d2c2}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!getPolygons@{getPolygons}}
+\index{getPolygons@{getPolygons}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{getPolygons()}{getPolygons()}}
+{\footnotesize\ttfamily std\+::vector$<$ unsigned int $>$ \& s21\+::\+Object\+Model\+::get\+Polygons (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Получает список всех полигонов модели. 
+
+Функция возвращает ссылку на вектор, содержащий все полигоны модели.
+
+\begin{DoxyReturn}{Возвращает}
+Ссылка на вектор полигонов модели. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_ae37b597d5a172c07ef3aaf2227314008}\label{classs21_1_1ObjectModel_ae37b597d5a172c07ef3aaf2227314008}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!getVertexes@{getVertexes}}
+\index{getVertexes@{getVertexes}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{getVertexes()}{getVertexes()}}
+{\footnotesize\ttfamily std\+::vector$<$ float $>$ \& s21\+::\+Object\+Model\+::get\+Vertexes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Получает список всех вершин модели. 
+
+Функция возвращает ссылку на вектор, содержащий все вершины модели. Для обеспечения совместимости с другими классами, возвращается неконстантная ссылка на данные.
+
+\begin{DoxyReturn}{Возвращает}
+Ссылка на вектор вершин модели. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_abf4bd4ebf75e3e55fde6a745830bd58f}\label{classs21_1_1ObjectModel_abf4bd4ebf75e3e55fde6a745830bd58f}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!loadModel@{loadModel}}
+\index{loadModel@{loadModel}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{loadModel()}{loadModel()}}
+{\footnotesize\ttfamily bool s21\+::\+Object\+Model\+::load\+Model (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{path }\end{DoxyParamCaption})}
+
+
+
+Загружает модель из файла по указанному пути. 
+
+Функция очищает текущую модель, парсит файл и проверяет валидность данных модели (вершин и граней). В случае успешной проверки возвращает true, в противном случае -\/ false.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em path} & Путь к файлу модели. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+true, если модель загружена и проверена успешно; false, если возникла ошибка. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_ae68533bc55528a3455317dd3e0102880}\label{classs21_1_1ObjectModel_ae68533bc55528a3455317dd3e0102880}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!normalize@{normalize}}
+\index{normalize@{normalize}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{normalize()}{normalize()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Model\+::normalize (\begin{DoxyParamCaption}\item[{float}]{scale\+Factor }\end{DoxyParamCaption}) const}
+
+
+
+Нормализует модель с использованием заданного масштабирующего фактора. 
+
+Метод применяет преобразование нормализации модели с заданным масштабирующим фактором. Для выполнения нормализации используется класс \mbox{\hyperlink{classs21_1_1Normalize}{Normalize}}.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em scale\+Factor} & Масштабирующий фактор. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_a1829ac2105127d4885b26f1fc8e99b67}\label{classs21_1_1ObjectModel_a1829ac2105127d4885b26f1fc8e99b67}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!operator=@{operator=}}
+\index{operator=@{operator=}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Model\+::operator= (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}} const \&}]{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+\mbox{\Hypertarget{classs21_1_1ObjectModel_a00e9054fca291a1f2935f260a160150a}\label{classs21_1_1ObjectModel_a00e9054fca291a1f2935f260a160150a}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!rotateX@{rotateX}}
+\index{rotateX@{rotateX}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{rotateX()}{rotateX()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Model\+::rotateX (\begin{DoxyParamCaption}\item[{float}]{angle }\end{DoxyParamCaption}) const}
+
+
+
+Выполняет поворот модели вокруг оси X. 
+
+Метод применяет преобразование поворота модели на заданный угол относительно оси X. Для выполнения поворота используется класс \mbox{\hyperlink{classs21_1_1RotateX}{RotateX}}.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em angle} & Угол поворота в радианах. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_ad327f10e18e175dae73754968319541c}\label{classs21_1_1ObjectModel_ad327f10e18e175dae73754968319541c}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!rotateY@{rotateY}}
+\index{rotateY@{rotateY}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{rotateY()}{rotateY()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Model\+::rotateY (\begin{DoxyParamCaption}\item[{float}]{angle }\end{DoxyParamCaption}) const}
+
+
+
+Выполняет поворот модели вокруг оси Y. 
+
+Метод применяет преобразование поворота модели на заданный угол относительно оси Y. Для выполнения поворота используется класс \mbox{\hyperlink{classs21_1_1RotateY}{RotateY}}.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em angle} & Угол поворота в радианах. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_a88558285195e602ee653141e4d6010db}\label{classs21_1_1ObjectModel_a88558285195e602ee653141e4d6010db}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!rotateZ@{rotateZ}}
+\index{rotateZ@{rotateZ}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{rotateZ()}{rotateZ()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Model\+::rotateZ (\begin{DoxyParamCaption}\item[{float}]{angle }\end{DoxyParamCaption}) const}
+
+
+
+Выполняет поворот модели вокруг оси Z. 
+
+Метод применяет преобразование поворота модели на заданный угол относительно оси Z. Для выполнения поворота используется класс \mbox{\hyperlink{classs21_1_1RotateZ}{RotateZ}}.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em angle} & Угол поворота в радианах. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_a9a2985f17c717f2c1d7c480800757096}\label{classs21_1_1ObjectModel_a9a2985f17c717f2c1d7c480800757096}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!scale@{scale}}
+\index{scale@{scale}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{scale()}{scale()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Model\+::scale (\begin{DoxyParamCaption}\item[{float}]{coefficient }\end{DoxyParamCaption}) const}
+
+
+
+Масштабирует модель с использованием заданного коэффициента. 
+
+Метод применяет преобразование масштабирования модели с заданным коэффициентом. Для выполнения масштабирования используется класс \mbox{\hyperlink{classs21_1_1ChangeScale}{Change\+Scale}}.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em coefficient} & Коэффициент масштабирования. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_aef78a048b58812a6cde97a3140441812}\label{classs21_1_1ObjectModel_aef78a048b58812a6cde97a3140441812}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!shift@{shift}}
+\index{shift@{shift}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{shift()}{shift()}}
+{\footnotesize\ttfamily void s21\+::\+Object\+Model\+::shift (\begin{DoxyParamCaption}\item[{float}]{shiftX,  }\item[{float}]{shiftY,  }\item[{float}]{shiftZ }\end{DoxyParamCaption}) const}
+
+
+
+Выполняет сдвиг модели по осям X, Y и Z. 
+
+Метод применяет преобразование сдвига модели на заданные значения для осей X, Y и Z. Для выполнения сдвига используется класс \mbox{\hyperlink{classs21_1_1Shift}{Shift}}.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em shiftX} & Сдвиг вдоль оси X. \\
+\hline
+{\em shiftY} & Сдвиг вдоль оси Y. \\
+\hline
+{\em shiftZ} & Сдвиг вдоль оси Z. \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{Данные класса}
+\mbox{\Hypertarget{classs21_1_1ObjectModel_a86a4070a7cab5d08bf90b0f80dea5da3}\label{classs21_1_1ObjectModel_a86a4070a7cab5d08bf90b0f80dea5da3}} 
+\index{s21::ObjectModel@{s21::ObjectModel}!vertexManager\_@{vertexManager\_}}
+\index{vertexManager\_@{vertexManager\_}!s21::ObjectModel@{s21::ObjectModel}}
+\doxysubsubsection{\texorpdfstring{vertexManager\_}{vertexManager\_}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}} s21\+::\+Object\+Model\+::vertex\+Manager\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/object/\mbox{\hyperlink{s21__object__model_8h}{s21\+\_\+object\+\_\+model.\+h}}\item 
+model/object/\mbox{\hyperlink{s21__object__model_8cpp}{s21\+\_\+object\+\_\+model.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,42 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# Node
+node_modules/
+dist/
+build/
+
+# Java
+target/
+*.class
+
+# C/C++
+*.o
+*.obj
+*.exe
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Qt / CMake
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+
+# Misc
+.env

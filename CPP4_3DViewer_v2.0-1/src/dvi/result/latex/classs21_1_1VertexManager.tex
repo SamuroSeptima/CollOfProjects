@@ -1,0 +1,224 @@
+\hypertarget{classs21_1_1VertexManager}{}\doxysection{Класс s21\+::Vertex\+Manager}
+\label{classs21_1_1VertexManager}\index{s21::VertexManager@{s21::VertexManager}}
+
+
+Класс для управления вершинами, полигонами и ребрами 3D-\/модели.  
+
+
+
+
+{\ttfamily \#include $<$s21\+\_\+vertex\+\_\+manager.\+h$>$}
+
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1VertexManager_a857bd77e02d72a7594ac497138132a42}{Vertex\+Manager}} ()
+\begin{DoxyCompactList}\small\item\em Конструктор класса \mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1VertexManager_a4bb273443a1ef9bc7075ad4c3a2b1c72}{add\+Vertex}} (float x, float y, float z)
+\begin{DoxyCompactList}\small\item\em Добавляет вершину в модель. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classs21_1_1VertexManager_ab447079132d0e07038ebc2eb0add1bd0}{add\+Polygon}} (std\+::vector$<$ unsigned int $>$ \&polygon)
+\begin{DoxyCompactList}\small\item\em Добавляет полигон в модель. \end{DoxyCompactList}\item 
+const std\+::vector$<$ float $>$ \& \mbox{\hyperlink{classs21_1_1VertexManager_affceb1601ffb18bbc943c1bcff2cf02d}{get\+Vertices}} () const
+\begin{DoxyCompactList}\small\item\em Получает список всех вершин модели. \end{DoxyCompactList}\item 
+std\+::vector$<$ unsigned int $>$ \& \mbox{\hyperlink{classs21_1_1VertexManager_aff282747402fd991d90c318137ecd311}{get\+Polygons}} ()
+\begin{DoxyCompactList}\small\item\em Получает список всех полигонов модели. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classs21_1_1VertexManager_ab9aaa20fde6b3d8edcd3b8b857482e7c}{get\+Count\+Vertexes}} () const
+\begin{DoxyCompactList}\small\item\em Получает количество вершин в модели. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classs21_1_1VertexManager_a06a5e9bc85212cd9d16d38113df1f9ef}{get\+Count\+Polygons}} () const
+\begin{DoxyCompactList}\small\item\em Получает количество полигонов в модели. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classs21_1_1VertexManager_a99acbc17466c48934a691d56ab83472f}{get\+Count\+Edges}} () const
+\begin{DoxyCompactList}\small\item\em Получает количество рёбер в модели. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+std\+::vector$<$ float $>$ \mbox{\hyperlink{classs21_1_1VertexManager_a8bcd1e507a3362a1b966ffe23dd6eeb7}{vertices\+\_\+}}
+\item 
+std\+::vector$<$ unsigned int $>$ \mbox{\hyperlink{classs21_1_1VertexManager_aa28e12e8d48559283bb4cba68be99420}{polygons\+\_\+}} \{\}
+\item 
+std\+::set$<$ std\+::pair$<$ unsigned int, unsigned int $>$ $>$ \mbox{\hyperlink{classs21_1_1VertexManager_ab740b6006bf6ca9aef2c6cc9cab89952}{edge\+Set\+\_\+}}
+\item 
+int \mbox{\hyperlink{classs21_1_1VertexManager_a4105da4c02b3e0f4a3a98889197baa4e}{count\+Polygons\+\_\+}}
+\item 
+int \mbox{\hyperlink{classs21_1_1VertexManager_a2e45023bc5209a666db38f37ae5b10cc}{count\+Vertexes\+\_\+}}
+\item 
+int \mbox{\hyperlink{classs21_1_1VertexManager_a87e3795d5a38dbc7f23efe31d75de53a}{count\+Edges\+\_\+}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для управления вершинами, полигонами и ребрами 3D-\/модели. 
+
+Класс {\ttfamily \mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}}} предоставляет функциональность для добавления вершин и полигонов, а также для получения информации о количестве вершин, полигонов и рёбер. Он используется для хранения данных 3D-\/модели и выполнения операций с этими данными. 
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1VertexManager_a857bd77e02d72a7594ac497138132a42}\label{classs21_1_1VertexManager_a857bd77e02d72a7594ac497138132a42}} 
+\index{s21::VertexManager@{s21::VertexManager}!VertexManager@{VertexManager}}
+\index{VertexManager@{VertexManager}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{VertexManager()}{VertexManager()}}
+{\footnotesize\ttfamily s21\+::\+Vertex\+Manager\+::\+Vertex\+Manager (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Конструктор класса \mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}}. 
+
+Инициализирует счетчики полигонов, вершин и рёбер значениями 0. 
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1VertexManager_ab447079132d0e07038ebc2eb0add1bd0}\label{classs21_1_1VertexManager_ab447079132d0e07038ebc2eb0add1bd0}} 
+\index{s21::VertexManager@{s21::VertexManager}!addPolygon@{addPolygon}}
+\index{addPolygon@{addPolygon}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{addPolygon()}{addPolygon()}}
+{\footnotesize\ttfamily void s21\+::\+Vertex\+Manager\+::add\+Polygon (\begin{DoxyParamCaption}\item[{std\+::vector$<$ unsigned int $>$ \&}]{polygon }\end{DoxyParamCaption})}
+
+
+
+Добавляет полигон в модель. 
+
+Метод добавляет полигон, состоящий из индексов вершин. Также обновляется количество рёбер и полигонов в модели. Индексы вершин в полигоне преобразуются (уменьшаются на 1), чтобы соответствовать используемому в системе индексации (с 0).
+
+
+\begin{DoxyParams}{Аргументы}
+{\em polygon} & Вектор индексов вершин, составляющих полигон. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1VertexManager_a4bb273443a1ef9bc7075ad4c3a2b1c72}\label{classs21_1_1VertexManager_a4bb273443a1ef9bc7075ad4c3a2b1c72}} 
+\index{s21::VertexManager@{s21::VertexManager}!addVertex@{addVertex}}
+\index{addVertex@{addVertex}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{addVertex()}{addVertex()}}
+{\footnotesize\ttfamily void s21\+::\+Vertex\+Manager\+::add\+Vertex (\begin{DoxyParamCaption}\item[{float}]{x,  }\item[{float}]{y,  }\item[{float}]{z }\end{DoxyParamCaption})}
+
+
+
+Добавляет вершину в модель. 
+
+Метод добавляет вершину с координатами (x, y, z) в модель. Вершины добавляются в вектор вершин, и увеличивается количество вершин.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em x} & Координата X вершины. \\
+\hline
+{\em y} & Координата Y вершины. \\
+\hline
+{\em z} & Координата Z вершины. \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classs21_1_1VertexManager_a99acbc17466c48934a691d56ab83472f}\label{classs21_1_1VertexManager_a99acbc17466c48934a691d56ab83472f}} 
+\index{s21::VertexManager@{s21::VertexManager}!getCountEdges@{getCountEdges}}
+\index{getCountEdges@{getCountEdges}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{getCountEdges()}{getCountEdges()}}
+{\footnotesize\ttfamily int s21\+::\+Vertex\+Manager\+::get\+Count\+Edges (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Получает количество рёбер в модели. 
+
+Возвращает количество рёбер в модели. Каждый полигон добавляет два рёбра, поэтому количество рёбер зависит от количества полигонов.
+
+\begin{DoxyReturn}{Возвращает}
+Количество рёбер в модели. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1VertexManager_a06a5e9bc85212cd9d16d38113df1f9ef}\label{classs21_1_1VertexManager_a06a5e9bc85212cd9d16d38113df1f9ef}} 
+\index{s21::VertexManager@{s21::VertexManager}!getCountPolygons@{getCountPolygons}}
+\index{getCountPolygons@{getCountPolygons}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{getCountPolygons()}{getCountPolygons()}}
+{\footnotesize\ttfamily int s21\+::\+Vertex\+Manager\+::get\+Count\+Polygons (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Получает количество полигонов в модели. 
+
+Возвращает количество полигонов, добавленных в модель.
+
+\begin{DoxyReturn}{Возвращает}
+Количество полигонов в модели. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1VertexManager_ab9aaa20fde6b3d8edcd3b8b857482e7c}\label{classs21_1_1VertexManager_ab9aaa20fde6b3d8edcd3b8b857482e7c}} 
+\index{s21::VertexManager@{s21::VertexManager}!getCountVertexes@{getCountVertexes}}
+\index{getCountVertexes@{getCountVertexes}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{getCountVertexes()}{getCountVertexes()}}
+{\footnotesize\ttfamily int s21\+::\+Vertex\+Manager\+::get\+Count\+Vertexes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Получает количество вершин в модели. 
+
+Возвращает количество вершин в модели, рассчитанное как размер вектора вершин, делённый на размерность вершины (обычно 3).
+
+\begin{DoxyReturn}{Возвращает}
+Количество вершин в модели. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1VertexManager_aff282747402fd991d90c318137ecd311}\label{classs21_1_1VertexManager_aff282747402fd991d90c318137ecd311}} 
+\index{s21::VertexManager@{s21::VertexManager}!getPolygons@{getPolygons}}
+\index{getPolygons@{getPolygons}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{getPolygons()}{getPolygons()}}
+{\footnotesize\ttfamily std\+::vector$<$ unsigned int $>$ \& s21\+::\+Vertex\+Manager\+::get\+Polygons (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Получает список всех полигонов модели. 
+
+Возвращает ссылку на вектор, содержащий все полигоны модели. Полигоны представлены в виде индексов вершин, где индексы находятся в порядке обхода рёбер.
+
+\begin{DoxyReturn}{Возвращает}
+Ссылка на вектор полигонов. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1VertexManager_affceb1601ffb18bbc943c1bcff2cf02d}\label{classs21_1_1VertexManager_affceb1601ffb18bbc943c1bcff2cf02d}} 
+\index{s21::VertexManager@{s21::VertexManager}!getVertices@{getVertices}}
+\index{getVertices@{getVertices}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{getVertices()}{getVertices()}}
+{\footnotesize\ttfamily const std\+::vector$<$ float $>$ \& s21\+::\+Vertex\+Manager\+::get\+Vertices (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Получает список всех вершин модели. 
+
+Возвращает ссылку на вектор, содержащий все вершины модели. Вершины хранятся последовательно, каждая вершина состоит из 3 значений (x, y, z).
+
+\begin{DoxyReturn}{Возвращает}
+Ссылка на вектор вершин. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Данные класса}
+\mbox{\Hypertarget{classs21_1_1VertexManager_a87e3795d5a38dbc7f23efe31d75de53a}\label{classs21_1_1VertexManager_a87e3795d5a38dbc7f23efe31d75de53a}} 
+\index{s21::VertexManager@{s21::VertexManager}!countEdges\_@{countEdges\_}}
+\index{countEdges\_@{countEdges\_}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{countEdges\_}{countEdges\_}}
+{\footnotesize\ttfamily int s21\+::\+Vertex\+Manager\+::count\+Edges\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classs21_1_1VertexManager_a4105da4c02b3e0f4a3a98889197baa4e}\label{classs21_1_1VertexManager_a4105da4c02b3e0f4a3a98889197baa4e}} 
+\index{s21::VertexManager@{s21::VertexManager}!countPolygons\_@{countPolygons\_}}
+\index{countPolygons\_@{countPolygons\_}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{countPolygons\_}{countPolygons\_}}
+{\footnotesize\ttfamily int s21\+::\+Vertex\+Manager\+::count\+Polygons\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classs21_1_1VertexManager_a2e45023bc5209a666db38f37ae5b10cc}\label{classs21_1_1VertexManager_a2e45023bc5209a666db38f37ae5b10cc}} 
+\index{s21::VertexManager@{s21::VertexManager}!countVertexes\_@{countVertexes\_}}
+\index{countVertexes\_@{countVertexes\_}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{countVertexes\_}{countVertexes\_}}
+{\footnotesize\ttfamily int s21\+::\+Vertex\+Manager\+::count\+Vertexes\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classs21_1_1VertexManager_ab740b6006bf6ca9aef2c6cc9cab89952}\label{classs21_1_1VertexManager_ab740b6006bf6ca9aef2c6cc9cab89952}} 
+\index{s21::VertexManager@{s21::VertexManager}!edgeSet\_@{edgeSet\_}}
+\index{edgeSet\_@{edgeSet\_}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{edgeSet\_}{edgeSet\_}}
+{\footnotesize\ttfamily std\+::set$<$std\+::pair$<$unsigned int, unsigned int$>$ $>$ s21\+::\+Vertex\+Manager\+::edge\+Set\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classs21_1_1VertexManager_aa28e12e8d48559283bb4cba68be99420}\label{classs21_1_1VertexManager_aa28e12e8d48559283bb4cba68be99420}} 
+\index{s21::VertexManager@{s21::VertexManager}!polygons\_@{polygons\_}}
+\index{polygons\_@{polygons\_}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{polygons\_}{polygons\_}}
+{\footnotesize\ttfamily std\+::vector$<$unsigned int$>$ s21\+::\+Vertex\+Manager\+::polygons\+\_\+ \{\}\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classs21_1_1VertexManager_a8bcd1e507a3362a1b966ffe23dd6eeb7}\label{classs21_1_1VertexManager_a8bcd1e507a3362a1b966ffe23dd6eeb7}} 
+\index{s21::VertexManager@{s21::VertexManager}!vertices\_@{vertices\_}}
+\index{vertices\_@{vertices\_}!s21::VertexManager@{s21::VertexManager}}
+\doxysubsubsection{\texorpdfstring{vertices\_}{vertices\_}}
+{\footnotesize\ttfamily std\+::vector$<$float$>$ s21\+::\+Vertex\+Manager\+::vertices\+\_\+\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/vertex/\mbox{\hyperlink{s21__vertex__manager_8h}{s21\+\_\+vertex\+\_\+manager.\+h}}\item 
+model/vertex/\mbox{\hyperlink{s21__vertex__manager_8cpp}{s21\+\_\+vertex\+\_\+manager.\+cpp}}\end{DoxyCompactItemize}

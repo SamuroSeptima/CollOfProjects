@@ -1,0 +1,540 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.9.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>3D_Viewer created by Abalonem, Casandra and Samurose: Класс s21::ObjectController</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectlogo"><img alt="Logo" src="doxy_logo.png"/></td>
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">3D_Viewer created by Abalonem, Casandra and Samurose
+   &#160;<span id="projectnumber">2.0</span>
+   </div>
+   <div id="projectbrief">Программа для визуализации каркасной модели в трехмерном пространстве.</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.9.1 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Поиск','.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Поиск');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="namespaces21.html">s21</a></li><li class="navelem"><a class="el" href="classs21_1_1ObjectController.html">ObjectController</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-methods">Открытые члены</a> &#124;
+<a href="#pri-attribs">Закрытые данные</a> &#124;
+<a href="classs21_1_1ObjectController-members.html">Полный список членов класса</a>  </div>
+  <div class="headertitle">
+<div class="title">Класс s21::ObjectController</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p>Класс-контроллер для управления 3D-моделью и её представлением.  
+ <a href="classs21_1_1ObjectController.html#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="s21__controller_8h_source.html">s21_controller.h</a>&gt;</code></p>
+<div class="dynheader">
+Граф связей класса s21::ObjectController:</div>
+<div class="dyncontent">
+<div class="center"><img src="classs21_1_1ObjectController__coll__graph.png" border="0" usemap="#as21_1_1ObjectController_coll__map" alt="Collaboration graph"/></div>
+<map name="as21_1_1ObjectController_coll__map" id="as21_1_1ObjectController_coll__map">
+<area shape="rect" title="Класс&#45;контроллер для управления 3D&#45;моделью и её представлением." alt="" coords="5,184,164,211"/>
+<area shape="rect" href="classs21_1_1ObjectModel.html" title="Класс для работы с 3D&#45;моделью." alt="" coords="17,95,152,121"/>
+<area shape="rect" href="classs21_1_1VertexManager.html" title="Класс для управления вершинами, полигонами и ребрами 3D&#45;модели." alt="" coords="9,5,161,32"/>
+</map>
+<center><span class="legend">[<a href="graph_legend.html">см. легенду</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
+Открытые члены</h2></td></tr>
+<tr class="memitem:a4a7cf2301b9265419db3685a66bddfbc"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#a4a7cf2301b9265419db3685a66bddfbc">ObjectController</a> ()</td></tr>
+<tr class="memdesc:a4a7cf2301b9265419db3685a66bddfbc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор класса <a class="el" href="classs21_1_1ObjectController.html" title="Класс-контроллер для управления 3D-моделью и её представлением.">ObjectController</a>.  <a href="classs21_1_1ObjectController.html#a4a7cf2301b9265419db3685a66bddfbc">Подробнее...</a><br /></td></tr>
+<tr class="separator:a4a7cf2301b9265419db3685a66bddfbc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2092cd50e13d9d37686a96ff849b4236"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#a2092cd50e13d9d37686a96ff849b4236">loadModel</a> (const std::string &amp;path)</td></tr>
+<tr class="memdesc:a2092cd50e13d9d37686a96ff849b4236"><td class="mdescLeft">&#160;</td><td class="mdescRight">Загружает 3D-модель из файла.  <a href="classs21_1_1ObjectController.html#a2092cd50e13d9d37686a96ff849b4236">Подробнее...</a><br /></td></tr>
+<tr class="separator:a2092cd50e13d9d37686a96ff849b4236"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acf1d2509610485c3f031f94b207f425d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#acf1d2509610485c3f031f94b207f425d">moveModel</a> (float x, float y, float z)</td></tr>
+<tr class="memdesc:acf1d2509610485c3f031f94b207f425d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Перемещает модель в заданном направлении.  <a href="classs21_1_1ObjectController.html#acf1d2509610485c3f031f94b207f425d">Подробнее...</a><br /></td></tr>
+<tr class="separator:acf1d2509610485c3f031f94b207f425d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad003da30791c35fe35bdd5c688d05d3e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#ad003da30791c35fe35bdd5c688d05d3e">rotateModelX</a> (float angle)</td></tr>
+<tr class="memdesc:ad003da30791c35fe35bdd5c688d05d3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поворачивает модель вокруг оси X.  <a href="classs21_1_1ObjectController.html#ad003da30791c35fe35bdd5c688d05d3e">Подробнее...</a><br /></td></tr>
+<tr class="separator:ad003da30791c35fe35bdd5c688d05d3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6035c0d4723af5859f2d577d0b6e0419"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#a6035c0d4723af5859f2d577d0b6e0419">rotateModelY</a> (float angle)</td></tr>
+<tr class="memdesc:a6035c0d4723af5859f2d577d0b6e0419"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поворачивает модель вокруг оси Y.  <a href="classs21_1_1ObjectController.html#a6035c0d4723af5859f2d577d0b6e0419">Подробнее...</a><br /></td></tr>
+<tr class="separator:a6035c0d4723af5859f2d577d0b6e0419"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af85510f6b32b6ea43fa07e414a75cdc1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#af85510f6b32b6ea43fa07e414a75cdc1">rotateModelZ</a> (float angle)</td></tr>
+<tr class="memdesc:af85510f6b32b6ea43fa07e414a75cdc1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Поворачивает модель вокруг оси Z.  <a href="classs21_1_1ObjectController.html#af85510f6b32b6ea43fa07e414a75cdc1">Подробнее...</a><br /></td></tr>
+<tr class="separator:af85510f6b32b6ea43fa07e414a75cdc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1791a729af8d5e918730ade5fbe0b1f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#ab1791a729af8d5e918730ade5fbe0b1f">changeScale</a> (float scale)</td></tr>
+<tr class="memdesc:ab1791a729af8d5e918730ade5fbe0b1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Изменяет масштаб модели.  <a href="classs21_1_1ObjectController.html#ab1791a729af8d5e918730ade5fbe0b1f">Подробнее...</a><br /></td></tr>
+<tr class="separator:ab1791a729af8d5e918730ade5fbe0b1f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7d66592182989b96f73d815f5f7b59a1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#a7d66592182989b96f73d815f5f7b59a1">setCenter</a> ()</td></tr>
+<tr class="memdesc:a7d66592182989b96f73d815f5f7b59a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Устанавливает центр модели в начале координат.  <a href="classs21_1_1ObjectController.html#a7d66592182989b96f73d815f5f7b59a1">Подробнее...</a><br /></td></tr>
+<tr class="separator:a7d66592182989b96f73d815f5f7b59a1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aab49c63d71dc6a8094fcdf97a3b2afe5"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; float &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#aab49c63d71dc6a8094fcdf97a3b2afe5">getVertexes</a> ()</td></tr>
+<tr class="memdesc:aab49c63d71dc6a8094fcdf97a3b2afe5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получает координаты всех вершин модели.  <a href="classs21_1_1ObjectController.html#aab49c63d71dc6a8094fcdf97a3b2afe5">Подробнее...</a><br /></td></tr>
+<tr class="separator:aab49c63d71dc6a8094fcdf97a3b2afe5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a47a424b0148e04522e2ef2bfeaeb42fc"><td class="memItemLeft" align="right" valign="top">std::vector&lt; unsigned int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#a47a424b0148e04522e2ef2bfeaeb42fc">getPolygons</a> ()</td></tr>
+<tr class="memdesc:a47a424b0148e04522e2ef2bfeaeb42fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Получает индексы вершин, формирующих полигоны модели.  <a href="classs21_1_1ObjectController.html#a47a424b0148e04522e2ef2bfeaeb42fc">Подробнее...</a><br /></td></tr>
+<tr class="separator:a47a424b0148e04522e2ef2bfeaeb42fc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aef9f86e0ee85b7d842e26c735bd2eff6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#aef9f86e0ee85b7d842e26c735bd2eff6">getCountVertexes</a> () const</td></tr>
+<tr class="memdesc:aef9f86e0ee85b7d842e26c735bd2eff6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает количество вершин модели.  <a href="classs21_1_1ObjectController.html#aef9f86e0ee85b7d842e26c735bd2eff6">Подробнее...</a><br /></td></tr>
+<tr class="separator:aef9f86e0ee85b7d842e26c735bd2eff6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2488d238fe5aa7ee0d3b57d336b27e78"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#a2488d238fe5aa7ee0d3b57d336b27e78">getCountPolygons</a> () const</td></tr>
+<tr class="memdesc:a2488d238fe5aa7ee0d3b57d336b27e78"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает количество полигонов модели.  <a href="classs21_1_1ObjectController.html#a2488d238fe5aa7ee0d3b57d336b27e78">Подробнее...</a><br /></td></tr>
+<tr class="separator:a2488d238fe5aa7ee0d3b57d336b27e78"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a70a242526a727dec50b8d057cd6f92b3"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#a70a242526a727dec50b8d057cd6f92b3">getCountEdges</a> () const</td></tr>
+<tr class="memdesc:a70a242526a727dec50b8d057cd6f92b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Возвращает количество рёбер модели.  <a href="classs21_1_1ObjectController.html#a70a242526a727dec50b8d057cd6f92b3">Подробнее...</a><br /></td></tr>
+<tr class="separator:a70a242526a727dec50b8d057cd6f92b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae6a16493bff3cb261836a107e42fd579"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#ae6a16493bff3cb261836a107e42fd579">clearModel</a> ()</td></tr>
+<tr class="memdesc:ae6a16493bff3cb261836a107e42fd579"><td class="mdescLeft">&#160;</td><td class="mdescRight">Очищает загруженную модель.  <a href="classs21_1_1ObjectController.html#ae6a16493bff3cb261836a107e42fd579">Подробнее...</a><br /></td></tr>
+<tr class="separator:ae6a16493bff3cb261836a107e42fd579"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
+Закрытые данные</h2></td></tr>
+<tr class="memitem:aeda4af25c584f046a34524ed45ba92c4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classs21_1_1ObjectModel.html">ObjectModel</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#aeda4af25c584f046a34524ed45ba92c4">model_</a></td></tr>
+<tr class="separator:aeda4af25c584f046a34524ed45ba92c4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3c1637c03a736c7fccc19e3547b8ee50"><td class="memItemLeft" align="right" valign="top">ViewPresenter &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classs21_1_1ObjectController.html#a3c1637c03a736c7fccc19e3547b8ee50">view_</a></td></tr>
+<tr class="separator:a3c1637c03a736c7fccc19e3547b8ee50"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Класс-контроллер для управления 3D-моделью и её представлением. </p>
+<p><code><a class="el" href="classs21_1_1ObjectController.html" title="Класс-контроллер для управления 3D-моделью и её представлением.">ObjectController</a></code> предоставляет интерфейс для загрузки, изменения и получения информации о 3D-модели. Используется для взаимодействия между моделью и представлением. </p>
+</div><h2 class="groupheader">Конструктор(ы)</h2>
+<a id="a4a7cf2301b9265419db3685a66bddfbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a7cf2301b9265419db3685a66bddfbc">&#9670;&nbsp;</a></span>ObjectController()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">s21::ObjectController::ObjectController </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Конструктор класса <a class="el" href="classs21_1_1ObjectController.html" title="Класс-контроллер для управления 3D-моделью и её представлением.">ObjectController</a>. </p>
+<p>Инициализирует объект контроллера, получая ссылки на экземпляры модели (<a class="el" href="classs21_1_1ObjectModel.html" title="Класс для работы с 3D-моделью.">ObjectModel</a>) и представления (ViewPresenter) через их методы <code>getInstance()</code>. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Методы</h2>
+<a id="ab1791a729af8d5e918730ade5fbe0b1f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1791a729af8d5e918730ade5fbe0b1f">&#9670;&nbsp;</a></span>changeScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void s21::ObjectController::changeScale </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>scale</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Изменяет масштаб модели. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">scale</td><td>Коэффициент масштаба (больше 1 - увеличение, меньше 1 - уменьшение). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ae6a16493bff3cb261836a107e42fd579"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6a16493bff3cb261836a107e42fd579">&#9670;&nbsp;</a></span>clearModel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void s21::ObjectController::clearModel </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Очищает загруженную модель. </p>
+
+</div>
+</div>
+<a id="a70a242526a727dec50b8d057cd6f92b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70a242526a727dec50b8d057cd6f92b3">&#9670;&nbsp;</a></span>getCountEdges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int s21::ObjectController::getCountEdges </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает количество рёбер модели. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Количество рёбер. </dd></dl>
+
+</div>
+</div>
+<a id="a2488d238fe5aa7ee0d3b57d336b27e78"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2488d238fe5aa7ee0d3b57d336b27e78">&#9670;&nbsp;</a></span>getCountPolygons()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int s21::ObjectController::getCountPolygons </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает количество полигонов модели. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Количество полигонов. </dd></dl>
+
+</div>
+</div>
+<a id="aef9f86e0ee85b7d842e26c735bd2eff6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef9f86e0ee85b7d842e26c735bd2eff6">&#9670;&nbsp;</a></span>getCountVertexes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int s21::ObjectController::getCountVertexes </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Возвращает количество вершин модели. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Количество вершин. </dd></dl>
+
+</div>
+</div>
+<a id="a47a424b0148e04522e2ef2bfeaeb42fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47a424b0148e04522e2ef2bfeaeb42fc">&#9670;&nbsp;</a></span>getPolygons()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; unsigned int &gt; s21::ObjectController::getPolygons </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получает индексы вершин, формирующих полигоны модели. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Вектор индексов вершин полигонов. </dd></dl>
+
+</div>
+</div>
+<a id="aab49c63d71dc6a8094fcdf97a3b2afe5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab49c63d71dc6a8094fcdf97a3b2afe5">&#9670;&nbsp;</a></span>getVertexes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const std::vector&lt; float &gt; &amp; s21::ObjectController::getVertexes </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Получает координаты всех вершин модели. </p>
+<dl class="section return"><dt>Возвращает</dt><dd>Константная ссылка на вектор координат вершин. </dd></dl>
+
+</div>
+</div>
+<a id="a2092cd50e13d9d37686a96ff849b4236"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2092cd50e13d9d37686a96ff849b4236">&#9670;&nbsp;</a></span>loadModel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool s21::ObjectController::loadModel </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>path</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Загружает 3D-модель из файла. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">path</td><td>Путь к файлу модели. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true, если модель успешно загружена, иначе false. </dd></dl>
+
+</div>
+</div>
+<a id="acf1d2509610485c3f031f94b207f425d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acf1d2509610485c3f031f94b207f425d">&#9670;&nbsp;</a></span>moveModel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void s21::ObjectController::moveModel </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>y</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>z</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Перемещает модель в заданном направлении. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>Смещение по оси X. </td></tr>
+    <tr><td class="paramname">y</td><td>Смещение по оси Y. </td></tr>
+    <tr><td class="paramname">z</td><td>Смещение по оси Z. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ad003da30791c35fe35bdd5c688d05d3e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad003da30791c35fe35bdd5c688d05d3e">&#9670;&nbsp;</a></span>rotateModelX()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void s21::ObjectController::rotateModelX </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>angle</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Поворачивает модель вокруг оси X. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">angle</td><td>Угол поворота в градусах. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a6035c0d4723af5859f2d577d0b6e0419"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6035c0d4723af5859f2d577d0b6e0419">&#9670;&nbsp;</a></span>rotateModelY()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void s21::ObjectController::rotateModelY </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>angle</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Поворачивает модель вокруг оси Y. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">angle</td><td>Угол поворота в градусах. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af85510f6b32b6ea43fa07e414a75cdc1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af85510f6b32b6ea43fa07e414a75cdc1">&#9670;&nbsp;</a></span>rotateModelZ()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void s21::ObjectController::rotateModelZ </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>angle</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Поворачивает модель вокруг оси Z. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">angle</td><td>Угол поворота в градусах. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7d66592182989b96f73d815f5f7b59a1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d66592182989b96f73d815f5f7b59a1">&#9670;&nbsp;</a></span>setCenter()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void s21::ObjectController::setCenter </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Устанавливает центр модели в начале координат. </p>
+
+</div>
+</div>
+<h2 class="groupheader">Данные класса</h2>
+<a id="aeda4af25c584f046a34524ed45ba92c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeda4af25c584f046a34524ed45ba92c4">&#9670;&nbsp;</a></span>model_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classs21_1_1ObjectModel.html">ObjectModel</a>&amp; s21::ObjectController::model_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3c1637c03a736c7fccc19e3547b8ee50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c1637c03a736c7fccc19e3547b8ee50">&#9670;&nbsp;</a></span>view_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ViewPresenter&amp; s21::ObjectController::view_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов классов находятся в файлах:<ul>
+<li>controller/<a class="el" href="s21__controller_8h_source.html">s21_controller.h</a></li>
+<li>controller/<a class="el" href="s21__controller_8cpp.html">s21_controller.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Создано системой&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1
+</small></address>
+</body>
+</html>

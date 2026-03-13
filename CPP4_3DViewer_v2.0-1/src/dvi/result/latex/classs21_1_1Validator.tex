@@ -1,0 +1,120 @@
+\hypertarget{classs21_1_1Validator}{}\doxysection{Класс s21\+::Validator}
+\label{classs21_1_1Validator}\index{s21::Validator@{s21::Validator}}
+
+
+{\ttfamily \#include $<$s21\+\_\+validator.\+h$>$}
+
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1Validator}{Validator}} \& \mbox{\hyperlink{classs21_1_1Validator_a05aa1575cc645f4cdd7fd374f969610b}{check}} ()
+\begin{DoxyCompactList}\small\item\em Инициализация проверки данных. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classs21_1_1Validator}{Validator}} \& \mbox{\hyperlink{classs21_1_1Validator_aa8023ef86142591b4c3c0b2c870f8926}{check\+Vertexes}} (const std\+::vector$<$ float $>$ \&vector\+Vertexes)
+\begin{DoxyCompactList}\small\item\em Проверяет корректность данных о вершинах. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classs21_1_1Validator}{Validator}} \& \mbox{\hyperlink{classs21_1_1Validator_aefe652903d1f7c76371813ee75f84323}{check\+Facets}} (std\+::vector$<$ unsigned int $>$ \&polygons, int count\+Vertexes)
+\begin{DoxyCompactList}\small\item\em Проверяет корректность данных о гранях (полигонах). \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classs21_1_1Validator_a70537456e285ca3a8728f9b4fa354bf1}{validate}} () const
+\begin{DoxyCompactList}\small\item\em Проверяет, все ли данные о вершинах и гранях корректны. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Закрытые данные}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classs21_1_1Validator_a1604439c99eb35f97d471e3862a184e8}{vertexes\+Valid}} = true
+\item 
+bool \mbox{\hyperlink{classs21_1_1Validator_a29daf1e12f98d731a12cc2e0973b7cc4}{facets\+Valid}} = true
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1Validator_a05aa1575cc645f4cdd7fd374f969610b}\label{classs21_1_1Validator_a05aa1575cc645f4cdd7fd374f969610b}} 
+\index{s21::Validator@{s21::Validator}!check@{check}}
+\index{check@{check}!s21::Validator@{s21::Validator}}
+\doxysubsubsection{\texorpdfstring{check()}{check()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classs21_1_1Validator}{Validator}} \& s21\+::\+Validator\+::check (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Инициализация проверки данных. 
+
+Этот метод инициализирует флаги проверки вершин и граней на true.
+
+\begin{DoxyReturn}{Возвращает}
+Ссылка на объект \mbox{\hyperlink{classs21_1_1Validator}{Validator}} для продолжения цепочки вызовов. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1Validator_aefe652903d1f7c76371813ee75f84323}\label{classs21_1_1Validator_aefe652903d1f7c76371813ee75f84323}} 
+\index{s21::Validator@{s21::Validator}!checkFacets@{checkFacets}}
+\index{checkFacets@{checkFacets}!s21::Validator@{s21::Validator}}
+\doxysubsubsection{\texorpdfstring{checkFacets()}{checkFacets()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classs21_1_1Validator}{Validator}} \& s21\+::\+Validator\+::check\+Facets (\begin{DoxyParamCaption}\item[{std\+::vector$<$ unsigned int $>$ \&}]{polygons,  }\item[{int}]{count\+Vertexes }\end{DoxyParamCaption})}
+
+
+
+Проверяет корректность данных о гранях (полигонах). 
+
+Этот метод проверяет, что количество элементов в векторе граней кратно длине префикса полигона (по умолчанию 2), а также, что все индексы граней соответствуют существующим вершинам. Если хотя бы одно из этих условий не выполняется, флаг корректности граней устанавливается в false.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em polygons} & Вектор индексов граней. \\
+\hline
+{\em count\+Vertexes} & Общее количество вершин в модели. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Ссылка на объект \mbox{\hyperlink{classs21_1_1Validator}{Validator}} для продолжения цепочки вызовов. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1Validator_aa8023ef86142591b4c3c0b2c870f8926}\label{classs21_1_1Validator_aa8023ef86142591b4c3c0b2c870f8926}} 
+\index{s21::Validator@{s21::Validator}!checkVertexes@{checkVertexes}}
+\index{checkVertexes@{checkVertexes}!s21::Validator@{s21::Validator}}
+\doxysubsubsection{\texorpdfstring{checkVertexes()}{checkVertexes()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classs21_1_1Validator}{Validator}} \& s21\+::\+Validator\+::check\+Vertexes (\begin{DoxyParamCaption}\item[{const std\+::vector$<$ float $>$ \&}]{vector\+Vertexes }\end{DoxyParamCaption})}
+
+
+
+Проверяет корректность данных о вершинах. 
+
+Этот метод проверяет, что размер вектора вершин кратен количеству компонент каждой вершины (по умолчанию 3\+: x, y, z). Если это условие нарушено, флаг корректности вершин устанавливается в false.
+
+
+\begin{DoxyParams}{Аргументы}
+{\em vector\+Vertexes} & Вектор данных о вершинах. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+Ссылка на объект \mbox{\hyperlink{classs21_1_1Validator}{Validator}} для продолжения цепочки вызовов. 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classs21_1_1Validator_a70537456e285ca3a8728f9b4fa354bf1}\label{classs21_1_1Validator_a70537456e285ca3a8728f9b4fa354bf1}} 
+\index{s21::Validator@{s21::Validator}!validate@{validate}}
+\index{validate@{validate}!s21::Validator@{s21::Validator}}
+\doxysubsubsection{\texorpdfstring{validate()}{validate()}}
+{\footnotesize\ttfamily bool s21\+::\+Validator\+::validate (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const}
+
+
+
+Проверяет, все ли данные о вершинах и гранях корректны. 
+
+Этот метод возвращает результат валидации\+: если все проверки прошли успешно, возвращается true, в противном случае — false.
+
+\begin{DoxyReturn}{Возвращает}
+true, если все данные корректны, false — в противном случае. 
+\end{DoxyReturn}
+
+
+\doxysubsection{Данные класса}
+\mbox{\Hypertarget{classs21_1_1Validator_a29daf1e12f98d731a12cc2e0973b7cc4}\label{classs21_1_1Validator_a29daf1e12f98d731a12cc2e0973b7cc4}} 
+\index{s21::Validator@{s21::Validator}!facetsValid@{facetsValid}}
+\index{facetsValid@{facetsValid}!s21::Validator@{s21::Validator}}
+\doxysubsubsection{\texorpdfstring{facetsValid}{facetsValid}}
+{\footnotesize\ttfamily bool s21\+::\+Validator\+::facets\+Valid = true\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classs21_1_1Validator_a1604439c99eb35f97d471e3862a184e8}\label{classs21_1_1Validator_a1604439c99eb35f97d471e3862a184e8}} 
+\index{s21::Validator@{s21::Validator}!vertexesValid@{vertexesValid}}
+\index{vertexesValid@{vertexesValid}!s21::Validator@{s21::Validator}}
+\doxysubsubsection{\texorpdfstring{vertexesValid}{vertexesValid}}
+{\footnotesize\ttfamily bool s21\+::\+Validator\+::vertexes\+Valid = true\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+model/validation/\mbox{\hyperlink{s21__validator_8h}{s21\+\_\+validator.\+h}}\item 
+model/validation/\mbox{\hyperlink{s21__validator_8cpp}{s21\+\_\+validator.\+cpp}}\end{DoxyCompactItemize}

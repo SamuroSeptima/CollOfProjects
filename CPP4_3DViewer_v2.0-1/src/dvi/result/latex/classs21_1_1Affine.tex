@@ -1,0 +1,49 @@
+\hypertarget{classs21_1_1Affine}{}\doxysection{Класс s21\+::Affine}
+\label{classs21_1_1Affine}\index{s21::Affine@{s21::Affine}}
+
+
+Класс для применения аффинных преобразований.  
+
+
+
+
+{\ttfamily \#include $<$s21\+\_\+affine.\+h$>$}
+
+\doxysubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classs21_1_1Affine_a6272e7707be00bfc1cc459aed215af82}{Affine}} ()=delete
+\end{DoxyCompactItemize}
+\doxysubsection*{Открытые статические члены}
+\begin{DoxyCompactItemize}
+\item 
+static void \mbox{\hyperlink{classs21_1_1Affine_acc1f5a687bf954f48cd1fc9c2e384a10}{apply\+Transformation}} (std\+::vector$<$ float $>$ \&vector\+Vertexes, \mbox{\hyperlink{classs21_1_1ITransformation}{ITransformation}} $\ast$transformation)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс для применения аффинных преобразований. 
+
+Класс предоставляет статический метод для применения различных аффинных преобразований (например, масштабирования, поворота, сдвига и т.\+д.) к координатам вершин. Метод использует интерфейс {\ttfamily \mbox{\hyperlink{classs21_1_1ITransformation}{ITransformation}}} для универсальности. 
+
+\doxysubsection{Конструктор(ы)}
+\mbox{\Hypertarget{classs21_1_1Affine_a6272e7707be00bfc1cc459aed215af82}\label{classs21_1_1Affine_a6272e7707be00bfc1cc459aed215af82}} 
+\index{s21::Affine@{s21::Affine}!Affine@{Affine}}
+\index{Affine@{Affine}!s21::Affine@{s21::Affine}}
+\doxysubsubsection{\texorpdfstring{Affine()}{Affine()}}
+{\footnotesize\ttfamily s21\+::\+Affine\+::\+Affine (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [delete]}}
+
+
+
+\doxysubsection{Методы}
+\mbox{\Hypertarget{classs21_1_1Affine_acc1f5a687bf954f48cd1fc9c2e384a10}\label{classs21_1_1Affine_acc1f5a687bf954f48cd1fc9c2e384a10}} 
+\index{s21::Affine@{s21::Affine}!applyTransformation@{applyTransformation}}
+\index{applyTransformation@{applyTransformation}!s21::Affine@{s21::Affine}}
+\doxysubsubsection{\texorpdfstring{applyTransformation()}{applyTransformation()}}
+{\footnotesize\ttfamily static void s21\+::\+Affine\+::apply\+Transformation (\begin{DoxyParamCaption}\item[{std\+::vector$<$ float $>$ \&}]{vector\+Vertexes,  }\item[{\mbox{\hyperlink{classs21_1_1ITransformation}{ITransformation}} $\ast$}]{transformation }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
+\item 
+model/affine/\mbox{\hyperlink{s21__affine_8h}{s21\+\_\+affine.\+h}}\end{DoxyCompactItemize}

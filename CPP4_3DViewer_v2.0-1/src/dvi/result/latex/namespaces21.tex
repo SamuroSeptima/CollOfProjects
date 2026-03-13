@@ -1,0 +1,145 @@
+\hypertarget{namespaces21}{}\doxysection{Пространство имен s21}
+\label{namespaces21}\index{s21@{s21}}
+\doxysubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classs21_1_1Affine}{Affine}}
+\begin{DoxyCompactList}\small\item\em Класс для применения аффинных преобразований. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1ITransformation}{ITransformation}}
+\begin{DoxyCompactList}\small\item\em Абстрактный интерфейс для всех типов трансформаций. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1Normalize}{Normalize}}
+\begin{DoxyCompactList}\small\item\em Класс для нормализации вершин. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1ChangeScale}{Change\+Scale}}
+\begin{DoxyCompactList}\small\item\em Класс для масштабирования вершин. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1Centralize}{Centralize}}
+\begin{DoxyCompactList}\small\item\em Класс для центрирования вершин. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1Shift}{Shift}}
+\begin{DoxyCompactList}\small\item\em Класс для сдвига вершин. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1Rotate}{Rotate}}
+\begin{DoxyCompactList}\small\item\em Абстрактный класс для поворота вершин. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1RotateX}{RotateX}}
+\begin{DoxyCompactList}\small\item\em Класс для поворота вершин вокруг оси X. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1RotateY}{RotateY}}
+\begin{DoxyCompactList}\small\item\em Класс для поворота вершин вокруг оси Y. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1RotateZ}{RotateZ}}
+\item 
+class \mbox{\hyperlink{classs21_1_1VectorUtils}{Vector\+Utils}}
+\begin{DoxyCompactList}\small\item\em Класс с утилитами для работы с векторами координат вершин. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1ObjectModel}{Object\+Model}}
+\begin{DoxyCompactList}\small\item\em Класс для работы с 3D-\/моделью. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1Parser}{Parser}}
+\item 
+class \mbox{\hyperlink{classs21_1_1VertexParser}{Vertex\+Parser}}
+\item 
+class \mbox{\hyperlink{classs21_1_1PolygonParser}{Polygon\+Parser}}
+\item 
+class \mbox{\hyperlink{classs21_1_1ModelParser}{Model\+Parser}}
+\item 
+class \mbox{\hyperlink{classs21_1_1Validator}{Validator}}
+\item 
+class \mbox{\hyperlink{classs21_1_1VertexManager}{Vertex\+Manager}}
+\begin{DoxyCompactList}\small\item\em Класс для управления вершинами, полигонами и ребрами 3D-\/модели. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{classs21_1_1ObjectController}{Object\+Controller}}
+\begin{DoxyCompactList}\small\item\em Класс-\/контроллер для управления 3D-\/моделью и её представлением. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Переменные}
+\begin{DoxyCompactItemize}
+\item 
+constexpr int \mbox{\hyperlink{namespaces21_a302217f9d40f2ba842dea8d2aca3603a}{X\+\_\+\+AXIS}} = 0
+\begin{DoxyCompactList}\small\item\em Константы, представляющие оси координат. \end{DoxyCompactList}\item 
+constexpr int \mbox{\hyperlink{namespaces21_a835713011e2a08eb6aec491586478c47}{Y\+\_\+\+AXIS}} = 1
+\begin{DoxyCompactList}\small\item\em Ось Y. \end{DoxyCompactList}\item 
+constexpr int \mbox{\hyperlink{namespaces21_a2d9a9c468ac31c6af9b69f0d90c041f5}{Z\+\_\+\+AXIS}} = 2
+\begin{DoxyCompactList}\small\item\em Ось Z. \end{DoxyCompactList}\item 
+constexpr float \mbox{\hyperlink{namespaces21_ab533c1361878d6c8b86c3ec72073ab3b}{EPSILON}} = 1e-\/6f
+\begin{DoxyCompactList}\small\item\em Константа для погрешности при сравнении чисел с плавающей точкой. \end{DoxyCompactList}\item 
+constexpr float \mbox{\hyperlink{namespaces21_ac12ffccedd46c3165885d5ab86b3afdd}{EPSILON\+\_\+\+SCALE}} = 1e-\/3f
+\begin{DoxyCompactList}\small\item\em Константа для погрешности при масштабировании. \end{DoxyCompactList}\item 
+constexpr float \mbox{\hyperlink{namespaces21_a540bc2bad0c554977e6ebe1536252163}{DEFAULT\+\_\+\+SCALE\+\_\+\+FACTOR}} = 1.\+0f
+\begin{DoxyCompactList}\small\item\em Константа для значения по умолчанию для коэффициента масштабирования. \end{DoxyCompactList}\item 
+constexpr int \mbox{\hyperlink{namespaces21_ac47f4b51b9f094949b7a01d9db477808}{VERTEX\+\_\+\+DIMENSION}} = 3
+\begin{DoxyCompactList}\small\item\em Константа, определяющая размерность вершины. \end{DoxyCompactList}\item 
+constexpr int \mbox{\hyperlink{namespaces21_a81b4eddb75c9e94072397f4deffc7953}{POLYGON\+\_\+\+PREFIX\+\_\+\+LENGTH}} = 2
+\begin{DoxyCompactList}\small\item\em Константа для длины префикса полигона. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Переменные}
+\mbox{\Hypertarget{namespaces21_a540bc2bad0c554977e6ebe1536252163}\label{namespaces21_a540bc2bad0c554977e6ebe1536252163}} 
+\index{s21@{s21}!DEFAULT\_SCALE\_FACTOR@{DEFAULT\_SCALE\_FACTOR}}
+\index{DEFAULT\_SCALE\_FACTOR@{DEFAULT\_SCALE\_FACTOR}!s21@{s21}}
+\doxysubsubsection{\texorpdfstring{DEFAULT\_SCALE\_FACTOR}{DEFAULT\_SCALE\_FACTOR}}
+{\footnotesize\ttfamily constexpr float s21\+::\+DEFAULT\+\_\+\+SCALE\+\_\+\+FACTOR = 1.\+0f\hspace{0.3cm}{\ttfamily [constexpr]}}
+
+
+
+Константа для значения по умолчанию для коэффициента масштабирования. 
+
+Значение коэффициента масштабирования, которое будет использоваться по умолчанию, если не задано другое. \mbox{\Hypertarget{namespaces21_ab533c1361878d6c8b86c3ec72073ab3b}\label{namespaces21_ab533c1361878d6c8b86c3ec72073ab3b}} 
+\index{s21@{s21}!EPSILON@{EPSILON}}
+\index{EPSILON@{EPSILON}!s21@{s21}}
+\doxysubsubsection{\texorpdfstring{EPSILON}{EPSILON}}
+{\footnotesize\ttfamily constexpr float s21\+::\+EPSILON = 1e-\/6f\hspace{0.3cm}{\ttfamily [constexpr]}}
+
+
+
+Константа для погрешности при сравнении чисел с плавающей точкой. 
+
+Используется для проверки точности при операциях с числами с плавающей точкой. \mbox{\Hypertarget{namespaces21_ac12ffccedd46c3165885d5ab86b3afdd}\label{namespaces21_ac12ffccedd46c3165885d5ab86b3afdd}} 
+\index{s21@{s21}!EPSILON\_SCALE@{EPSILON\_SCALE}}
+\index{EPSILON\_SCALE@{EPSILON\_SCALE}!s21@{s21}}
+\doxysubsubsection{\texorpdfstring{EPSILON\_SCALE}{EPSILON\_SCALE}}
+{\footnotesize\ttfamily constexpr float s21\+::\+EPSILON\+\_\+\+SCALE = 1e-\/3f\hspace{0.3cm}{\ttfamily [constexpr]}}
+
+
+
+Константа для погрешности при масштабировании. 
+
+Применяется для сравнения значений масштабирования с некоторым порогом. \mbox{\Hypertarget{namespaces21_a81b4eddb75c9e94072397f4deffc7953}\label{namespaces21_a81b4eddb75c9e94072397f4deffc7953}} 
+\index{s21@{s21}!POLYGON\_PREFIX\_LENGTH@{POLYGON\_PREFIX\_LENGTH}}
+\index{POLYGON\_PREFIX\_LENGTH@{POLYGON\_PREFIX\_LENGTH}!s21@{s21}}
+\doxysubsubsection{\texorpdfstring{POLYGON\_PREFIX\_LENGTH}{POLYGON\_PREFIX\_LENGTH}}
+{\footnotesize\ttfamily constexpr int s21\+::\+POLYGON\+\_\+\+PREFIX\+\_\+\+LENGTH = 2\hspace{0.3cm}{\ttfamily [constexpr]}}
+
+
+
+Константа для длины префикса полигона. 
+
+Используется для определения длины префикса, который присутствует в данных полигона. \mbox{\Hypertarget{namespaces21_ac47f4b51b9f094949b7a01d9db477808}\label{namespaces21_ac47f4b51b9f094949b7a01d9db477808}} 
+\index{s21@{s21}!VERTEX\_DIMENSION@{VERTEX\_DIMENSION}}
+\index{VERTEX\_DIMENSION@{VERTEX\_DIMENSION}!s21@{s21}}
+\doxysubsubsection{\texorpdfstring{VERTEX\_DIMENSION}{VERTEX\_DIMENSION}}
+{\footnotesize\ttfamily constexpr int s21\+::\+VERTEX\+\_\+\+DIMENSION = 3\hspace{0.3cm}{\ttfamily [constexpr]}}
+
+
+
+Константа, определяющая размерность вершины. 
+
+Вершины считаются трехмерными (x, y, z), соответственно эта константа равна 3. \mbox{\Hypertarget{namespaces21_a302217f9d40f2ba842dea8d2aca3603a}\label{namespaces21_a302217f9d40f2ba842dea8d2aca3603a}} 
+\index{s21@{s21}!X\_AXIS@{X\_AXIS}}
+\index{X\_AXIS@{X\_AXIS}!s21@{s21}}
+\doxysubsubsection{\texorpdfstring{X\_AXIS}{X\_AXIS}}
+{\footnotesize\ttfamily constexpr int s21\+::\+X\+\_\+\+AXIS = 0\hspace{0.3cm}{\ttfamily [constexpr]}}
+
+
+
+Константы, представляющие оси координат. 
+
+Значения используются для идентификации осей в трехмерном пространстве. Ось X \mbox{\Hypertarget{namespaces21_a835713011e2a08eb6aec491586478c47}\label{namespaces21_a835713011e2a08eb6aec491586478c47}} 
+\index{s21@{s21}!Y\_AXIS@{Y\_AXIS}}
+\index{Y\_AXIS@{Y\_AXIS}!s21@{s21}}
+\doxysubsubsection{\texorpdfstring{Y\_AXIS}{Y\_AXIS}}
+{\footnotesize\ttfamily constexpr int s21\+::\+Y\+\_\+\+AXIS = 1\hspace{0.3cm}{\ttfamily [constexpr]}}
+
+
+
+Ось Y. 
+
+\mbox{\Hypertarget{namespaces21_a2d9a9c468ac31c6af9b69f0d90c041f5}\label{namespaces21_a2d9a9c468ac31c6af9b69f0d90c041f5}} 
+\index{s21@{s21}!Z\_AXIS@{Z\_AXIS}}
+\index{Z\_AXIS@{Z\_AXIS}!s21@{s21}}
+\doxysubsubsection{\texorpdfstring{Z\_AXIS}{Z\_AXIS}}
+{\footnotesize\ttfamily constexpr int s21\+::\+Z\+\_\+\+AXIS = 2\hspace{0.3cm}{\ttfamily [constexpr]}}
+
+
+
+Ось Z. 
+
